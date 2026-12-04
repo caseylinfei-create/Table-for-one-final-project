@@ -58,12 +58,12 @@ jobs:
         run: docker build -t table-for-one .
       - name: Boot it like Render does
         run: |
-          docker run -d --name app --network host \
-            -e DATABASE_URL=postgres://postgres:postgres@localhost:5432/table_for_one \
+          docker run -d --name app -p 8080:80 --add-host=host.docker.internal:host-gateway \
+            -e DATABASE_URL=postgres://postgres:postgres@host.docker.internal:5432/table_for_one \
             -e SECRET_KEY_BASE=ci-only-not-secret -e WEB_CONCURRENCY=0 -e SOLID_QUEUE_IN_PUMA=true \
             table-for-one
           for i in $(seq 1 90); do
-            code=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:80/up || true)
+            code=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:8080/up || true)
             [ "$code" = "200" ] || [ "$code" = "301" ] && break
             sleep 2
           done
