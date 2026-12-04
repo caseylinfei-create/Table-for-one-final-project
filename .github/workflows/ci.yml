@@ -71,4 +71,5 @@ jobs:
           echo "health: $code"
           [ "$code" = "200" ] || [ "$code" = "301" ]
       - name: Sample data loaded on first boot
-        run: docker exec app ./bin/rails runner 'puts "recipes=#{Recipe.count} users=#{User.count}"; exit(Recipe.count == 70 ? 0 : 1)'
+        run: |
+          docker exec app ./bin/rails runner 'puts "recipes=#{Recipe.count} users=#{User.count}"; exit(Recipe.count == 70 ? 0 : 1)'
