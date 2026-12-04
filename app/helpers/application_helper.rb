@@ -27,8 +27,13 @@ module ApplicationHelper
     if recipe.photo?
       image_tag(recipe.image_url, { :alt => recipe.name, :class => css_class, :loading => "lazy" })
     else
+      # No photo yet: a little diner menu card with the dish name instead.
       content_tag(:div, { :class => "#{css_class} dish-img--placeholder dish-#{recipe.cuisine.downcase}", :role => "img", :"aria-label" => recipe.name }) do
-        content_tag(:span, recipe.cuisine)
+        content_tag(:span, { :class => "ph-card" }) do
+          content_tag(:span, recipe.cuisine, { :class => "ph-cuisine" }) +
+            content_tag(:span, recipe.name, { :class => "ph-name" }) +
+            content_tag(:span, "photo coming soon", { :class => "ph-note" })
+        end
       end
     end
   end

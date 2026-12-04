@@ -70,7 +70,20 @@ form.inline, .inline { display: inline; margin: 0; }
 .section { margin-top: 36px; }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .two-col { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 24px; align-items: start; }
-@media (max-width: 760px) { .two-col { grid-template-columns: 1fr; } .me-link span { display: none; } }
+@media (max-width: 760px) {
+  .two-col { grid-template-columns: 1fr; }
+  .me-link span { display: none; }
+  .topbar-inner { padding: 8px 14px 0; gap: 8px 12px; }
+  .brand { flex: 1; font-size: 22px; }
+  .nav { order: 3; flex: 0 0 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
+  .nav-link { white-space: nowrap; padding: 7px 12px; font-size: 15px; }
+  .page { padding: 20px 14px 40px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .recipe-card-body { padding: 10px 12px 12px; }
+  .recipe-card-title { font-size: 16px; }
+  .recipe-card-meta .muted { display: none; }
+  .ph-note { display: none; }
+}
 .stack { display: flex; flex-direction: column; gap: 8px; }
 .actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
 
@@ -144,19 +157,29 @@ input:focus-visible, select:focus-visible, .btn:focus-visible, .chip:focus-visib
 .meter span { display: block; height: 100%; background: var(--green); border-radius: inherit; }
 
 .dish-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: var(--chip); }
-.dish-img--placeholder { display: grid; place-items: center; color: #fff; font-family: var(--font-display); font-size: 24px; letter-spacing: 0.04em;
-  background-image: radial-gradient(circle at 30% 30%, rgb(255 255 255 / 0.25) 0 18%, transparent 19%), radial-gradient(circle at 70% 70%, rgb(255 255 255 / 0.15) 0 26%, transparent 27%); }
-.dish-chinese { background-color: #c8283a; }
-.dish-japanese { background-color: #2f3d57; }
-.dish-korean { background-color: #b2552e; }
-.dish-thai { background-color: #1f7552; }
-.dish-western { background-color: #a5802a; }
+.dish-img--placeholder { --c: var(--accent); display: grid; place-items: center; padding: 14px; background-color: var(--c);
+  background-image: repeating-linear-gradient(45deg, rgb(255 255 255 / 0.07) 0 10px, transparent 10px 20px); }
+.ph-card { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center;
+  background: var(--paper); border-radius: 12px; outline: 2px dashed var(--c); outline-offset: -8px; padding: 16px; }
+.ph-cuisine { font-size: 11px; font-weight: 900; letter-spacing: 0.18em; text-transform: uppercase; color: var(--c); }
+.ph-name { font-family: var(--font-display); font-size: clamp(18px, 2.2vw, 24px); line-height: 1.1; color: var(--ink); }
+.ph-note { font-size: 11px; font-weight: 700; color: var(--muted); font-style: italic; }
+.dish-chinese { --c: #c8283a; }
+.dish-japanese { --c: #2f3d57; }
+.dish-korean { --c: #b2552e; }
+.dish-thai { --c: #1f7552; }
+.dish-western { --c: #9a7420; }
+.recipe-photo.dish-img--placeholder { display: grid; }
+.recipe-photo .ph-name { font-size: clamp(26px, 4vw, 40px); }
+.log-img.dish-img--placeholder { padding: 4px; }
+.log-img .ph-card { padding: 2px; outline: 0; gap: 0; }
+.log-img .ph-cuisine, .log-img .ph-note { display: none; }
+.log-img .ph-name { font-size: 10px; }
 
 /* ---------------------------------------------------------- recipe page */
 
 .recipe-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px; align-items: start; margin-bottom: 32px; }
 .recipe-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); display: block; }
-.recipe-photo.dish-img--placeholder { font-size: 36px; }
 .cook-form { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
 .recipe-body { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 32px; align-items: start; }
 @media (max-width: 860px) { .recipe-head, .recipe-body { grid-template-columns: 1fr; } }
