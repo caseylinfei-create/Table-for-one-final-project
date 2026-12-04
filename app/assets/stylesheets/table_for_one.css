@@ -76,13 +76,8 @@ form.inline, .inline { display: inline; margin: 0; }
   .topbar-inner { padding: 8px 14px 0; gap: 8px 12px; }
   .brand { flex: 1; font-size: 22px; }
   .nav { order: 3; flex: 0 0 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
-  .nav-link { white-space: nowrap; padding: 7px 12px; font-size: 15px; }
+  .nav-link { white-space: nowrap; padding: 6px 10px; font-size: 14px; }
   .page { padding: 20px 14px 40px; }
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .recipe-card-body { padding: 10px 12px 12px; }
-  .recipe-card-title { font-size: 16px; }
-  .recipe-card-meta .muted { display: none; }
-  .ph-note { display: none; }
 }
 .stack { display: flex; flex-direction: column; gap: 8px; }
 .actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
@@ -273,3 +268,16 @@ a.tk-name:hover { color: var(--accent); }
 @media (max-width: 720px) { .auth { grid-template-columns: 1fr; } .auth-art { display: none; } }
 #error_explanation { background: #fadadd; color: var(--accent-deep); padding: 12px 16px; border-radius: 12px; }
 #error_explanation h2 { font-size: 15px; }
+
+/* ---------------------------------------------------------- phone (kept last so it wins) */
+
+@media (max-width: 760px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .recipe-card-body { padding: 10px 12px 12px; }
+  .recipe-card-title { font-size: 15px; }
+  .recipe-card-meta .muted, .recipe-card-missing, .ph-note { display: none; }
+  .ph-card { padding: 8px; outline-offset: -5px; }
+  .ph-name { font-size: 15px; }
+  .recipe-photo .ph-name { font-size: 28px; }
+  .dish-img--placeholder { padding: 8px; }
+}
