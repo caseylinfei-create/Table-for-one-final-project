@@ -8,7 +8,8 @@ fi
 
 # If running the rails server then create or migrate existing database
 if [ "${@: -2:1}" == "./bin/rails" ] && [ "${@: -1:1}" == "server" ]; then
-  ./bin/rails db:prepare
+  # On the very first boot (empty database) this also loads the recipes and demo users.
+  ./bin/rails db:prepare sample_data_if_empty
 fi
 
 exec "${@}"

@@ -127,3 +127,12 @@ task({ sample_data: :environment }) do
   puts "#{User.count} users (password: password), #{PantryItem.count} pantry items, #{Cook.count} cooks"
   puts "Sign in as casey@example.com / password"
 end
+
+desc "Load the sample data only when the database has no recipes yet (used on first deploy)"
+task({ sample_data_if_empty: :environment }) do
+  if Recipe.exists?
+    puts "Recipes already loaded; skipping sample data."
+  else
+    Rake::Task["sample_data"].invoke
+  end
+end

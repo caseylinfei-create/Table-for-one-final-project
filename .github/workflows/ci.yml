@@ -40,9 +40,35 @@ jobs:
         run: bundle exec rspec spec/requests
 
   docker:
-    # Builds the same image Render builds, so a broken production bundle or asset compile shows up here.
+    # Builds and boots the same image Render runs, so production problems show up here first.
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: table_for_one
+        ports: [ "5432:5432" ]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - name: Build production image
         run: docker build -t table-for-one .
+      - name: Boot it like Render does
+        run: |
+          docker run -d --name app --network host \
+            -e DATABASE_URL=postgres://postgres:postgres@localhost:5432/table_for_one \
+            -e SECRET_KEY_BASE=ci-only-not-secret -e WEB_CONCURRENCY=0 -e SOLID_QUEUE_IN_PUMA=true \
+            table-for-one
+          for i in $(seq 1 90); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:80/up || true)
+            [ "$code" = "200" ] || [ "$code" = "301" ] && break
+            sleep 2
+          done
+          docker logs app | tail -40
+          echo "health: $code"
+          [ "$code" = "200" ] || [ "$code" = "301" ]
+      - name: Sample data loaded on first boot
+        run: docker exec app ./bin/rails runner 'puts "recipes=#{Recipe.count} users=#{User.count}"; exit(Recipe.count == 70 ? 0 : 1)'
