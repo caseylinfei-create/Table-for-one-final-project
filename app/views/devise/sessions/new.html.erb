@@ -1,0 +1,28 @@
+<% content_for(:title, "Sign in") %>
+
+<div class="auth">
+  <div class="auth-art">
+    <%= image_tag("chefs/shortcake.webp", { :alt => "", :class => "auth-chef" }) %>
+  </div>
+  <div class="auth-card card">
+    <p class="eyebrow">Table for One</p>
+    <h1 class="display">Cook for one, waste nothing.</h1>
+    <p class="muted">Tell us what’s in your fridge. We’ll tell you what’s for dinner.</p>
+
+    <%= form_for(resource, as: resource_name, url: session_path(resource_name), html: { class: "stack" }) do |f| %>
+      <%= f.label :email %>
+      <%= f.email_field :email, autofocus: true, autocomplete: "email" %>
+
+      <%= f.label :password %>
+      <%= f.password_field :password, autocomplete: "current-password" %>
+
+      <% if devise_mapping.rememberable? %>
+        <label class="check"><%= f.check_box :remember_me %> Remember me</label>
+      <% end %>
+
+      <%= f.submit "Sign in", class: "btn btn--primary" %>
+    <% end %>
+
+    <p class="small">New here? <%= link_to "Create an account", new_registration_path(resource_name) %></p>
+  </div>
+</div>

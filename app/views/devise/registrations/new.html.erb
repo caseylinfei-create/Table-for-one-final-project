@@ -1,0 +1,32 @@
+<% content_for(:title, "Sign up") %>
+
+<div class="auth">
+  <div class="auth-art">
+    <%= image_tag("chefs/wok.webp", { :alt => "", :class => "auth-chef" }) %>
+  </div>
+  <div class="auth-card card">
+    <p class="eyebrow">Table for One</p>
+    <h1 class="display">Set up your kitchen</h1>
+
+    <%= form_for(resource, as: resource_name, url: registration_path(resource_name), html: { class: "stack" }) do |f| %>
+      <%= render "devise/shared/error_messages", resource: resource %>
+
+      <%= f.label :name, "Your name" %>
+      <%= f.text_field :name, autocomplete: "given-name" %>
+
+      <%= f.label :email %>
+      <%= f.email_field :email, autofocus: true, autocomplete: "email" %>
+
+      <%= f.label :password %>
+      <%= f.password_field :password, autocomplete: "new-password" %>
+      <% if @minimum_password_length %><p class="muted small"><%= @minimum_password_length %> characters minimum</p><% end %>
+
+      <%= f.label :password_confirmation %>
+      <%= f.password_field :password_confirmation, autocomplete: "new-password" %>
+
+      <%= f.submit "Create my kitchen", class: "btn btn--primary" %>
+    <% end %>
+
+    <p class="small">Already have an account? <%= link_to "Sign in", new_session_path(resource_name) %></p>
+  </div>
+</div>
