@@ -10,9 +10,76 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2025_03_13_202311) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_04_220600) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
+
+  create_table "cooks", force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.integer "recipe_id"
+    t.datetime "updated_at", null: false
+    t.integer "user_id"
+    t.index ["recipe_id"], name: "index_cooks_on_recipe_id"
+    t.index ["user_id"], name: "index_cooks_on_user_id"
+  end
+
+  create_table "ingredients", force: :cascade do |t|
+    t.string "category"
+    t.datetime "created_at", null: false
+    t.string "name"
+    t.string "unit"
+    t.datetime "updated_at", null: false
+    t.index ["name"], name: "index_ingredients_on_name", unique: true
+  end
+
+  create_table "pantry_items", force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.integer "ingredient_id"
+    t.decimal "quantity"
+    t.datetime "updated_at", null: false
+    t.integer "user_id"
+    t.index ["user_id", "ingredient_id"], name: "index_pantry_items_on_user_id_and_ingredient_id", unique: true
+  end
+
+  create_table "recipe_ingredients", force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.integer "ingredient_id"
+    t.boolean "optional", default: false
+    t.decimal "quantity"
+    t.integer "recipe_id"
+    t.string "unit"
+    t.datetime "updated_at", null: false
+    t.index ["ingredient_id"], name: "index_recipe_ingredients_on_ingredient_id"
+    t.index ["recipe_id"], name: "index_recipe_ingredients_on_recipe_id"
+  end
+
+  create_table "recipe_steps", force: :cascade do |t|
+    t.text "body"
+    t.datetime "created_at", null: false
+    t.string "heat"
+    t.integer "minutes"
+    t.text "note"
+    t.integer "position"
+    t.integer "recipe_id"
+    t.string "temperature"
+    t.string "title"
+    t.datetime "updated_at", null: false
+    t.index ["recipe_id"], name: "index_recipe_steps_on_recipe_id"
+  end
+
+  create_table "recipes", force: :cascade do |t|
+    t.text "blurb"
+    t.datetime "created_at", null: false
+    t.string "cuisine"
+    t.string "flavor"
+    t.string "image_url"
+    t.integer "minutes"
+    t.string "name"
+    t.text "note"
+    t.string "photo_credit"
+    t.string "source_url"
+    t.datetime "updated_at", null: false
+  end
 
   create_table "solid_cable_messages", force: :cascade do |t|
     t.binary "channel", null: false
@@ -154,6 +221,21 @@ ActiveRecord::Schema[8.1].define(version: 2025_03_13_202311) do
     t.index ["expires_at"], name: "index_solid_queue_semaphores_on_expires_at"
     t.index ["key", "value"], name: "index_solid_queue_semaphores_on_key_and_value"
     t.index ["key"], name: "index_solid_queue_semaphores_on_key", unique: true
+  end
+
+
+  create_table "users", force: :cascade do |t|
+    t.string "chef", default: "shortcake"
+    t.datetime "created_at", null: false
+    t.string "email", default: "", null: false
+    t.string "encrypted_password", default: "", null: false
+    t.string "name"
+    t.datetime "remember_created_at"
+    t.datetime "reset_password_sent_at"
+    t.string "reset_password_token"
+    t.datetime "updated_at", null: false
+    t.index ["email"], name: "index_users_on_email", unique: true
+    t.index ["reset_password_token"], name: "index_users_on_reset_password_token", unique: true
   end
 
   add_foreign_key "solid_queue_blocked_executions", "solid_queue_jobs", column: "job_id", on_delete: :cascade
