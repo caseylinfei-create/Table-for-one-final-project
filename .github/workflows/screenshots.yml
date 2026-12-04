@@ -1,0 +1,51 @@
+name: Screenshots
+
+# Run by hand from the Actions tab: boots the app with sample data and saves screenshots to the "screenshots" branch.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  shoot:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: [ "5432:5432" ]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/table_for_one?sslmode=disable
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: .ruby-version
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Database and sample data
+        run: bin/rails db:prepare sample_data
+      - name: Start the app
+        run: |
+          bin/rails server -p 3000 -d
+          for i in $(seq 1 60); do curl -sf localhost:3000/up >/dev/null && break; sleep 1; done
+      - name: Take screenshots
+        run: |
+          mkdir -p /tmp/shots && cp script/screenshots.js /tmp/shots/ && cd /tmp/shots
+          npm init -y >/dev/null && npm i playwright@1.48.2 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+          node screenshots.js
+      - name: Push to the screenshots branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: screenshots
+          publish_dir: /tmp/shots
+          exclude_assets: "node_modules,package.json,package-lock.json,screenshots.js"
+          force_orphan: true
