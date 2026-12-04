@@ -1,0 +1,9194 @@
+{
+"ingredients": [
+{
+"key": "tomato",
+"name": "Tomato",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "onion",
+"name": "Onion",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "potato",
+"name": "Potato",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "sweet-potato",
+"name": "Sweet Potato",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "carrot",
+"name": "Carrot",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "daikon",
+"name": "Daikon",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "cabbage",
+"name": "Cabbage",
+"category": "vegetables",
+"unit": "head"
+},
+{
+"key": "napa-cabbage",
+"name": "Napa Cabbage",
+"category": "vegetables",
+"unit": "head"
+},
+{
+"key": "bok-choy",
+"name": "Bok Choy",
+"category": "vegetables",
+"unit": "bunch"
+},
+{
+"key": "spinach",
+"name": "Spinach",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "lettuce",
+"name": "Lettuce",
+"category": "vegetables",
+"unit": "head"
+},
+{
+"key": "broccoli",
+"name": "Broccoli",
+"category": "vegetables",
+"unit": "head"
+},
+{
+"key": "cauliflower",
+"name": "Cauliflower",
+"category": "vegetables",
+"unit": "head"
+},
+{
+"key": "cucumber",
+"name": "Cucumber",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "zucchini",
+"name": "Zucchini",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "eggplant",
+"name": "Eggplant",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "bell-pepper",
+"name": "Bell Pepper",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "mushroom",
+"name": "Button Mushroom",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "shiitake",
+"name": "Shiitake",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "enoki",
+"name": "Enoki",
+"category": "vegetables",
+"unit": "pack"
+},
+{
+"key": "bean-sprouts",
+"name": "Bean Sprouts",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "scallion",
+"name": "Scallion",
+"category": "vegetables",
+"unit": "stalk"
+},
+{
+"key": "leek",
+"name": "Leek",
+"category": "vegetables",
+"unit": "stalk"
+},
+{
+"key": "celery",
+"name": "Celery",
+"category": "vegetables",
+"unit": "stalk"
+},
+{
+"key": "cilantro",
+"name": "Cilantro",
+"category": "vegetables",
+"unit": "bunch"
+},
+{
+"key": "thai-basil",
+"name": "Thai Basil",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "basil",
+"name": "Basil",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "lemongrass",
+"name": "Lemongrass",
+"category": "vegetables",
+"unit": "stalk"
+},
+{
+"key": "corn",
+"name": "Corn",
+"category": "vegetables",
+"unit": "pc"
+},
+{
+"key": "green-beans",
+"name": "Green Beans",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "asparagus",
+"name": "Asparagus",
+"category": "vegetables",
+"unit": "bunch"
+},
+{
+"key": "kale",
+"name": "Kale",
+"category": "vegetables",
+"unit": "handful"
+},
+{
+"key": "lemon",
+"name": "Lemon",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "lime",
+"name": "Lime",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "apple",
+"name": "Apple",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "banana",
+"name": "Banana",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "avocado",
+"name": "Avocado",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "mango",
+"name": "Mango",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "orange",
+"name": "Orange",
+"category": "fruits",
+"unit": "pc"
+},
+{
+"key": "strawberry",
+"name": "Strawberries",
+"category": "fruits",
+"unit": "handful"
+},
+{
+"key": "pineapple",
+"name": "Pineapple",
+"category": "fruits",
+"unit": "slice"
+},
+{
+"key": "chicken-breast",
+"name": "Chicken Breast",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "chicken-thigh",
+"name": "Chicken Thigh",
+"category": "meat",
+"unit": "pc"
+},
+{
+"key": "ground-pork",
+"name": "Ground Pork",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "pork-belly",
+"name": "Pork Belly",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "pork-loin",
+"name": "Lean Pork",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "beef-slices",
+"name": "Thin Beef Slices",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "ground-beef",
+"name": "Ground Beef",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "ground-chicken",
+"name": "Ground Chicken",
+"category": "meat",
+"unit": "serving"
+},
+{
+"key": "steak",
+"name": "Beef Steak",
+"category": "meat",
+"unit": "pc"
+},
+{
+"key": "bacon",
+"name": "Bacon",
+"category": "meat",
+"unit": "slice"
+},
+{
+"key": "ham",
+"name": "Ham",
+"category": "meat",
+"unit": "slice"
+},
+{
+"key": "sausage",
+"name": "Sausage",
+"category": "meat",
+"unit": "pc"
+},
+{
+"key": "shrimp",
+"name": "Shrimp",
+"category": "seafood",
+"unit": "handful"
+},
+{
+"key": "salmon",
+"name": "Salmon Fillet",
+"category": "seafood",
+"unit": "pc"
+},
+{
+"key": "white-fish",
+"name": "White Fish Fillet",
+"category": "seafood",
+"unit": "pc"
+},
+{
+"key": "squid",
+"name": "Squid",
+"category": "seafood",
+"unit": "pc"
+},
+{
+"key": "clams",
+"name": "Clams",
+"category": "seafood",
+"unit": "handful"
+},
+{
+"key": "canned-tuna",
+"name": "Canned Tuna",
+"category": "seafood",
+"unit": "can"
+},
+{
+"key": "egg",
+"name": "Egg",
+"category": "eggs-dairy",
+"unit": "pc"
+},
+{
+"key": "milk",
+"name": "Milk",
+"category": "eggs-dairy",
+"unit": "cup"
+},
+{
+"key": "heavy-cream",
+"name": "Heavy Cream",
+"category": "eggs-dairy",
+"unit": "cup"
+},
+{
+"key": "cheese-slice",
+"name": "Cheese Slice",
+"category": "eggs-dairy",
+"unit": "slice"
+},
+{
+"key": "mozzarella",
+"name": "Mozzarella",
+"category": "eggs-dairy",
+"unit": "handful"
+},
+{
+"key": "parmesan",
+"name": "Parmesan",
+"category": "eggs-dairy",
+"unit": "handful"
+},
+{
+"key": "yogurt",
+"name": "Plain Yogurt",
+"category": "eggs-dairy",
+"unit": "cup"
+},
+{
+"key": "rice",
+"name": "Rice (uncooked)",
+"category": "grains",
+"unit": "cup"
+},
+{
+"key": "cooked-rice",
+"name": "Leftover Rice",
+"category": "grains",
+"unit": "bowl"
+},
+{
+"key": "pasta",
+"name": "Pasta",
+"category": "grains",
+"unit": "serving"
+},
+{
+"key": "ramen",
+"name": "Ramen Noodles",
+"category": "grains",
+"unit": "pack"
+},
+{
+"key": "noodles",
+"name": "Wheat Noodles",
+"category": "grains",
+"unit": "serving"
+},
+{
+"key": "udon",
+"name": "Udon",
+"category": "grains",
+"unit": "pack"
+},
+{
+"key": "rice-noodles",
+"name": "Rice Noodles",
+"category": "grains",
+"unit": "serving"
+},
+{
+"key": "bread",
+"name": "Bread",
+"category": "grains",
+"unit": "slice"
+},
+{
+"key": "baguette",
+"name": "Baguette",
+"category": "grains",
+"unit": "pc"
+},
+{
+"key": "tortilla",
+"name": "Tortilla",
+"category": "grains",
+"unit": "pc"
+},
+{
+"key": "rice-cakes",
+"name": "Rice Cakes (tteok)",
+"category": "grains",
+"unit": "handful"
+},
+{
+"key": "flour",
+"name": "Flour",
+"category": "grains",
+"unit": "cup"
+},
+{
+"key": "firm-tofu",
+"name": "Firm Tofu",
+"category": "tofu-beans",
+"unit": "pack"
+},
+{
+"key": "silken-tofu",
+"name": "Silken Tofu",
+"category": "tofu-beans",
+"unit": "pack"
+},
+{
+"key": "edamame",
+"name": "Edamame",
+"category": "tofu-beans",
+"unit": "handful"
+},
+{
+"key": "chickpeas",
+"name": "Chickpeas",
+"category": "tofu-beans",
+"unit": "can"
+},
+{
+"key": "black-beans",
+"name": "Black Beans",
+"category": "tofu-beans",
+"unit": "can"
+},
+{
+"key": "soy-milk",
+"name": "Soy Milk",
+"category": "tofu-beans",
+"unit": "cup"
+},
+{
+"key": "frozen-dumplings",
+"name": "Frozen Dumplings",
+"category": "frozen",
+"unit": "serving"
+},
+{
+"key": "frozen-peas",
+"name": "Frozen Peas",
+"category": "frozen",
+"unit": "handful"
+},
+{
+"key": "frozen-veg",
+"name": "Frozen Mixed Veg",
+"category": "frozen",
+"unit": "handful"
+},
+{
+"key": "frozen-shrimp",
+"name": "Frozen Shrimp",
+"category": "frozen",
+"unit": "handful"
+},
+{
+"key": "frozen-corn",
+"name": "Frozen Corn",
+"category": "frozen",
+"unit": "handful"
+},
+{
+"key": "kimchi",
+"name": "Kimchi",
+"category": "other",
+"unit": "bowl"
+},
+{
+"key": "coconut-milk",
+"name": "Coconut Milk",
+"category": "other",
+"unit": "can"
+},
+{
+"key": "canned-tomato",
+"name": "Canned Tomatoes",
+"category": "other",
+"unit": "can"
+},
+{
+"key": "chicken-stock",
+"name": "Chicken Stock",
+"category": "other",
+"unit": "cup"
+},
+{
+"key": "seaweed",
+"name": "Seaweed Sheets",
+"category": "other",
+"unit": "sheet"
+},
+{
+"key": "peanuts",
+"name": "Peanuts",
+"category": "other",
+"unit": "handful"
+},
+{
+"key": "curry-roux",
+"name": "Curry Roux Cube",
+"category": "other",
+"unit": "pc"
+},
+{
+"key": "wakame",
+"name": "Dried Wakame",
+"category": "other",
+"unit": "handful"
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"name": "Oil",
+"group": "basics"
+},
+{
+"key": "salt",
+"name": "Salt",
+"group": "basics"
+},
+{
+"key": "sugar",
+"name": "Sugar",
+"group": "basics"
+},
+{
+"key": "soy-sauce",
+"name": "Soy Sauce",
+"group": "basics"
+},
+{
+"key": "dark-soy",
+"name": "Dark Soy",
+"group": "basics"
+},
+{
+"key": "vinegar",
+"name": "Vinegar",
+"group": "basics"
+},
+{
+"key": "cooking-wine",
+"name": "Cooking Wine",
+"group": "basics"
+},
+{
+"key": "cornstarch",
+"name": "Cornstarch",
+"group": "basics"
+},
+{
+"key": "black-pepper",
+"name": "Black Pepper",
+"group": "basics"
+},
+{
+"key": "white-pepper",
+"name": "White Pepper",
+"group": "basics"
+},
+{
+"key": "garlic",
+"name": "Garlic",
+"group": "fresh"
+},
+{
+"key": "ginger",
+"name": "Ginger",
+"group": "fresh"
+},
+{
+"key": "sesame-oil",
+"name": "Sesame Oil",
+"group": "asian"
+},
+{
+"key": "oyster-sauce",
+"name": "Oyster Sauce",
+"group": "asian"
+},
+{
+"key": "dried-chili",
+"name": "Dried Chili",
+"group": "asian"
+},
+{
+"key": "doubanjiang",
+"name": "Doubanjiang",
+"group": "asian"
+},
+{
+"key": "sichuan-pepper",
+"name": "Sichuan Pepper",
+"group": "asian"
+},
+{
+"key": "mirin",
+"name": "Mirin",
+"group": "asian"
+},
+{
+"key": "miso",
+"name": "Miso",
+"group": "asian"
+},
+{
+"key": "fish-sauce",
+"name": "Fish Sauce",
+"group": "asian"
+},
+{
+"key": "birds-eye-chili",
+"name": "Bird's Eye Chili",
+"group": "asian"
+},
+{
+"key": "green-curry",
+"name": "Green Curry Paste",
+"group": "asian"
+},
+{
+"key": "tom-yum",
+"name": "Tom Yum Paste",
+"group": "asian"
+},
+{
+"key": "gochujang",
+"name": "Gochujang",
+"group": "asian"
+},
+{
+"key": "chili-flakes",
+"name": "Chili Flakes",
+"group": "asian"
+},
+{
+"key": "dashi",
+"name": "Dashi Granules",
+"group": "asian"
+},
+{
+"key": "tamarind",
+"name": "Tamarind Paste",
+"group": "asian"
+},
+{
+"key": "sesame-seeds",
+"name": "Sesame Seeds",
+"group": "asian"
+},
+{
+"key": "butter",
+"name": "Butter",
+"group": "western"
+},
+{
+"key": "olive-oil",
+"name": "Olive Oil",
+"group": "western"
+},
+{
+"key": "ketchup",
+"name": "Ketchup",
+"group": "western"
+},
+{
+"key": "honey",
+"name": "Honey",
+"group": "western"
+},
+{
+"key": "mayo",
+"name": "Mayonnaise",
+"group": "western"
+},
+{
+"key": "paprika",
+"name": "Paprika",
+"group": "western"
+},
+{
+"key": "cumin",
+"name": "Ground Cumin",
+"group": "western"
+}
+],
+"recipes": [
+{
+"key": "tomato-egg-stir-fry",
+"name": "Tomato & Egg Stir-fry",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 12,
+"blurb": "Soft eggs in a sweet-sour tomato sauce. The great Chinese home staple.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "tomato",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "ketchup",
+"amount": 1,
+"unit": "tbsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the tomatoes into wedges. Beat the eggs with a pinch of the salt. Slice the scallion, keeping the white and green parts apart.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Scramble the eggs",
+"text": "Heat about two-thirds of the oil until it shimmers. Pour in the eggs, let them set for 10 seconds, then fold gently until just set with a few soft spots. Move to a plate.",
+"heat": "Medium-high",
+"minutes": 1,
+"c": 160,
+"f": 320,
+"label": "Oil, approx.",
+"note": null
+},
+{
+"title": "Cook the tomatoes",
+"text": "Add the rest of the oil and the scallion whites. Add the tomatoes and stir-fry until they soften and release their juice.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Season",
+"text": "Stir in the sugar, the remaining salt and the ketchup if using. Splash in {{2 tbsp}} water if the pan looks dry.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Bring it together",
+"text": "Return the eggs and fold for 30 seconds so they soak up the sauce. Scatter the scallion greens and serve over rice.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "egg-fried-rice",
+"name": "Egg Fried Rice",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 12,
+"blurb": "Day-old rice, hot wok, a few eggs. Done in ten minutes.",
+"note": "Use cold, day-old rice. Freshly cooked rice steams and turns mushy.",
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 2,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "frozen-peas",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+},
+{
+"key": "ham",
+"quantity": 2,
+"unit": "slice",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "white-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Break up the cold rice with your hands so no clumps remain. Beat the eggs. Slice the scallions. Dice the ham if using.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Scramble",
+"text": "Heat the oil in a wok or large pan. Pour in the eggs and stir until about 80% set.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry the rice",
+"text": "Add the rice and press out any clumps with the spatula. Toss until every grain is hot and starts to jump in the pan.",
+"heat": "High",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Season",
+"text": "Add the peas and ham if using. Season with the salt, soy sauce and white pepper and toss for 1 minute.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Stir in the scallions, toss for 30 seconds and serve.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "mapo-tofu",
+"name": "Mapo Tofu",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 20,
+"blurb": "Silky tofu in a numbing, chili-bean sauce with a little pork.",
+"note": null,
+"photo": {
+"file": "mapo-tofu.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/麻婆豆腐"
+},
+"source": null,
+"ingredients": [
+{
+"key": "silken-tofu",
+"quantity": 0.5,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "ground-pork",
+"quantity": 0.5,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "doubanjiang",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "sichuan-pepper",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Firm up the tofu",
+"text": "Cut the tofu into 2 cm cubes. Slide them into lightly salted simmering water for 2 minutes, then drain carefully. This keeps them from breaking later.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toast and chop",
+"text": "Toast the Sichuan pepper in a dry pan until fragrant, then crush it. Mince the garlic and ginger. Slice the scallion.",
+"heat": "Low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Brown the meat",
+"text": "Heat the oil. Add the meat, break it up and fry until no pink remains and the edges crisp.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": 71,
+"f": 160,
+"label": "Ground meat, internal",
+"note": null
+},
+{
+"title": "Build the sauce",
+"text": "Lower the heat. Stir in the doubanjiang until the oil turns red, then the garlic, ginger and chili flakes for 30 seconds. Add {{120 ml}} water and the soy sauce.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer the tofu",
+"text": "Slide in the tofu. Push it gently with the back of the spatula instead of stirring, and let it simmer to absorb the sauce.",
+"heat": "Medium-low",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Thicken",
+"text": "Mix the cornstarch with {{2 tbsp}} water. Pour it in a third at a time, nudging the pan, until the sauce clings to the tofu. Top with the Sichuan pepper and scallion.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "garlic-bok-choy",
+"name": "Garlic Bok Choy",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 8,
+"blurb": "Bright, crunchy greens with golden garlic. Five minutes at the stove.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "bok-choy",
+"quantity": 1,
+"unit": "bunch",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Halve the bok choy lengthwise and rinse the grit out of the base. Shake dry. Thinly slice the garlic.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Golden garlic",
+"text": "Heat the oil, add the garlic and stir until pale gold.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Stir-fry",
+"text": "Turn up the heat, add the bok choy and toss for 1 minute. Add {{2 tbsp}} water, cover and steam until the stems are just tender.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Season",
+"text": "Uncover, add the salt and the oyster sauce if using, toss and serve right away.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "kung-pao-chicken",
+"name": "Kung Pao Chicken",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 25,
+"blurb": "Sweet, tangy, a little numbing, with crunchy peanuts.",
+"note": null,
+"photo": {
+"file": "kung-pao-chicken.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/宫保鸡丁"
+},
+"source": null,
+"ingredients": [
+{
+"key": "chicken-breast",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "peanuts",
+"quantity": 0.5,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 2,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "bell-pepper",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "dried-chili",
+"amount": 6,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "sichuan-pepper",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Marinate",
+"text": "Cut the chicken into 1.5 cm cubes. Toss with a third of the soy sauce, the cooking wine and half the cornstarch. Rest for 10 minutes.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Make the sauce",
+"text": "Stir together the rest of the soy sauce, the vinegar, sugar, remaining cornstarch and {{2 tbsp}} water. Snip the dried chilies in half and shake out most of the seeds. Slice the garlic, ginger, scallions and pepper.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Bloom the chilies",
+"text": "Heat the oil. Add the dried chilies and Sichuan pepper and stir until the chilies darken slightly. Do not let them blacken.",
+"heat": "Medium-low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the chicken",
+"text": "Turn the heat up, add the chicken and spread it out. Stir-fry until the pieces are opaque all the way through.",
+"heat": "High",
+"minutes": 4,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Finish",
+"text": "Add the garlic, ginger, scallions and pepper for 30 seconds. Stir the sauce, pour it in and toss until glossy. Add the peanuts and serve.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "hot-and-sour-soup",
+"name": "Hot and Sour Soup",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Peppery, tangy broth with tofu, mushrooms and silky egg ribbons.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-stock",
+"quantity": 1.5,
+"unit": "cup",
+"optional": false
+},
+{
+"key": "firm-tofu",
+"quantity": 0.25,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "shiitake",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 2,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "white-pepper",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "dark-soy",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sesame-oil",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the tofu and mushrooms into thin strips. Beat the egg. Mix the cornstarch with {{3 tbsp}} water.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Bring the stock to a boil, add the mushrooms and tofu and simmer. Season with the soy sauce, dark soy and white pepper.",
+"heat": "Medium",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Thicken",
+"text": "Stir the cornstarch mix again and drizzle it in while stirring until the soup turns silky.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg ribbons",
+"text": "Lower the heat so the soup barely moves. Pour in the egg in a thin stream while slowly stirring in one direction.",
+"heat": "Low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Turn off the heat. Stir in the vinegar last so it stays sharp, then the sesame oil and scallion. It should taste peppery and tangy.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "steamed-egg-custard",
+"name": "Steamed Egg Custard",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 18,
+"blurb": "Silky, savory egg custard. Comfort in a bowl.",
+"note": null,
+"photo": {
+"file": "steamed-egg-custard.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/鸡蛋羹"
+},
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sesame-oil",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Mix",
+"text": "Beat the eggs with the salt. Whisk in {{150 ml}} warm water, about one and a half times the volume of the eggs.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Strain",
+"text": "Pour through a sieve into a heatproof bowl and skim off any bubbles. Cover with a plate or foil.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Steam",
+"text": "Set the bowl on a rack over simmering water, cover the pot and steam until set with a slight wobble in the center.",
+"heat": "Low",
+"minutes": 11,
+"c": null,
+"f": null,
+"label": null,
+"note": "High heat makes the custard bubbly and tough. Keep the water at a gentle simmer."
+},
+{
+"title": "Finish",
+"text": "Drizzle with the soy sauce and sesame oil and scatter the scallion.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "scallion-pancake",
+"name": "Scallion Pancake",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 50,
+"blurb": "Flaky, chewy layers full of scallion. Worth the 30-minute rest.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "flour",
+"quantity": 0.75,
+"unit": "cup",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 3,
+"unit": "stalk",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 2,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Make the dough",
+"text": "Stir {{60 ml}} just-boiled water into the flour, then {{2 tbsp}} cold water. Knead into a soft, smooth dough.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Rest",
+"text": "Cover the dough and let it rest so it relaxes and rolls out easily.",
+"heat": null,
+"minutes": 30,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Roll and fill",
+"text": "Roll the dough into a thin rectangle. Brush with a little oil and sesame oil, sprinkle with the salt and chopped scallion. Roll it up like a rope, coil it into a snail, tuck the end under and flatten to about 0.5 cm.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry",
+"text": "Heat the rest of the oil in a pan. Fry the pancake until golden and crisp on both sides, flipping a few times.",
+"heat": "Medium",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fluff and serve",
+"text": "Push the edges toward the center with two spatulas to open up the layers, then cut into wedges.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "red-braised-pork-belly",
+"name": "Red-braised Pork Belly",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 75,
+"blurb": "Hong shao rou: glossy, sticky, melt-in-the-mouth pork.",
+"note": null,
+"photo": {
+"file": "red-braised-pork-belly.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/湖南家常红烧肉"
+},
+"source": null,
+"ingredients": [
+{
+"key": "pork-belly",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "dark-soy",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 3,
+"unit": "slice",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Blanch",
+"text": "Cut the pork belly into 3 cm cubes. Put them in a pot of cold water, bring to a boil and cook for 3 minutes. Drain and rinse off the scum.",
+"heat": "High",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Make the caramel",
+"text": "Heat the oil and sugar in a heavy pot, stirring until the sugar melts into an amber syrup. Watch closely, it burns fast.",
+"heat": "Medium-low",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Color the pork",
+"text": "Add the pork and stir to coat it in caramel. Add the cooking wine, soy sauce, dark soy, ginger and scallion.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Braise",
+"text": "Pour in hot water to just cover the pork. Bring to a boil, cover and simmer gently until a chopstick slides in easily.",
+"heat": "Low",
+"minutes": 50,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Reduce",
+"text": "Uncover, turn up the heat and stir often until the sauce is thick and glossy and coats every piece.",
+"heat": "High",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "hot-sour-potato",
+"name": "Hot & Sour Shredded Potato",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Crunchy potato threads with vinegar and dried chili.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "potato",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "dried-chili",
+"amount": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sichuan-pepper",
+"amount": 0.25,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Shred and rinse",
+"text": "Peel the potato and cut it into thin matchsticks. Rinse in cold water two or three times until the water runs clear, then drain well. Removing starch keeps them crisp.",
+"heat": null,
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Aromatics",
+"text": "Heat the oil. Add the Sichuan pepper and dried chilies for 20 seconds, then the sliced garlic.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Stir-fry",
+"text": "Turn up the heat, add the potato and toss constantly.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Season",
+"text": "Pour the vinegar around the edge of the wok, add the salt and toss until just tender but still crunchy.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "dry-fried-green-beans",
+"name": "Dry-fried Green Beans",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 18,
+"blurb": "Blistered, wrinkly beans with garlic and chili.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "green-beans",
+"quantity": 2,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "ground-pork",
+"quantity": 0.25,
+"unit": "serving",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 2,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "dried-chili",
+"amount": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sichuan-pepper",
+"amount": 0.25,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Trim the beans and dry them very well. Wet beans spatter in hot oil. Mince the garlic.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Blister",
+"text": "Heat the oil. Add the beans and fry, turning now and then, until wrinkled and blistered in spots.",
+"heat": "Medium-high",
+"minutes": 7,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Brown the pork",
+"text": "Push the beans to one side. Add the pork if using and fry until browned and crisp.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": 71,
+"f": 160,
+"label": "Ground meat, internal",
+"note": null
+},
+{
+"title": "Finish",
+"text": "Add the garlic, chilies and Sichuan pepper for 30 seconds, then the soy sauce and sugar. Toss everything together.",
+"heat": "Medium-high",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "fish-fragrant-eggplant",
+"name": "Fish-fragrant Eggplant",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 22,
+"blurb": "Yu xiang qiezi: soft eggplant in a sweet, sour, garlicky sauce. No fish inside.",
+"note": null,
+"photo": {
+"file": "fish-fragrant-eggplant.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/鱼香茄子"
+},
+"source": null,
+"ingredients": [
+{
+"key": "eggplant",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 2,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "doubanjiang",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Salt the eggplant",
+"text": "Cut the eggplant into finger-length strips. Toss with the salt and let sit, then pat dry. It soaks up less oil this way.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Make the sauce",
+"text": "Mix the soy sauce, vinegar, sugar, cornstarch and {{3 tbsp}} water. Mince the garlic and ginger and slice the scallion.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry the eggplant",
+"text": "Heat most of the oil. Fry the eggplant until soft and golden at the edges. Set aside.",
+"heat": "Medium-high",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Aromatics",
+"text": "Add the rest of the oil and the doubanjiang. Stir until the oil turns red, then add the garlic and ginger for 30 seconds.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Combine",
+"text": "Return the eggplant, pour in the sauce and toss until it thickens and coats. Scatter the scallion.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "potstickers",
+"name": "Pan-fried Potstickers",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Frozen dumplings with crisp bottoms and juicy tops.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "frozen-dumplings",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sesame-oil",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Fry the bottoms",
+"text": "Heat the oil in a nonstick pan with a lid. Place the frozen dumplings flat side down, not touching, and fry until the bottoms are light golden.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Steam",
+"text": "Carefully pour in {{80 ml}} water, it will spatter. Cover right away and cook until the water is almost gone.",
+"heat": "Medium",
+"minutes": 8,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Crisp",
+"text": "Uncover and keep cooking until the water evaporates and the bottoms crisp up again. Cut one open: the filling should be steaming hot throughout.",
+"heat": "Medium",
+"minutes": 2,
+"c": 74,
+"f": 165,
+"label": "Filling, internal",
+"note": null
+},
+{
+"title": "Dipping sauce",
+"text": "Mix the soy sauce, vinegar, chili flakes and sesame oil. Serve the dumplings crisp side up.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "beef-and-broccoli",
+"name": "Beef & Broccoli",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 22,
+"blurb": "Tender beef and bright broccoli in a glossy oyster sauce.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "beef-slices",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "broccoli",
+"quantity": 0.5,
+"unit": "head",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Marinate",
+"text": "Toss the beef with half the soy sauce, half the cornstarch and the cooking wine. Rest while you prep.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Blanch the broccoli",
+"text": "Cut the broccoli into florets. Boil for 90 seconds, then drain.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Make the sauce",
+"text": "Mix the oyster sauce, remaining soy sauce, sugar, remaining cornstarch and {{4 tbsp}} water. Mince the garlic and ginger.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sear the beef",
+"text": "Heat most of the oil until it just starts to smoke. Spread the beef in one layer, sear for 1 minute without moving, flip for 30 seconds, then remove.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Add the rest of the oil, then the garlic and ginger for 20 seconds. Add the broccoli and sauce. When it bubbles and turns glossy, return the beef and toss.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "smashed-cucumber",
+"name": "Smashed Cucumber Salad",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Cool, garlicky, tangy. The side dish for every spicy meal.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "cucumber",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cilantro",
+"quantity": 0.25,
+"unit": "bunch",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Smash",
+"text": "Lay the cucumber on a board and press down with the flat of a knife until it cracks open. Cut into bite-size pieces.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Salt",
+"text": "Toss with the salt and let drain in a sieve, then pour off the liquid.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Dress",
+"text": "Mince the garlic and mix with the vinegar, soy sauce, sugar, sesame oil and chili flakes.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toss",
+"text": "Toss the cucumber with the dressing and the cilantro. Best eaten within 30 minutes.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "silky-scrambled-eggs",
+"name": "Silky Scrambled Eggs",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 6,
+"blurb": "Hua dan: soft, glossy folds of egg with a little milk. Five minutes, start to finish.",
+"note": null,
+"photo": {
+"file": "silky-scrambled-eggs.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/炒滑蛋"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/炒滑蛋",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "egg",
+"quantity": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "milk",
+"quantity": 0.125,
+"unit": "cup",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Beat",
+"text": "Beat the eggs with the milk, the salt and 1 tsp of the oil until smooth. The oil in the eggs keeps them silky.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Heat the pan",
+"text": "Heat a nonstick pan for 30 seconds, add the rest of the oil and swirl to coat. Wait another 30 seconds, then turn the heat down.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fold",
+"text": "Pour in the eggs and leave them for 5 seconds. Push the set edges slowly toward the center in big folds, letting the runny egg flow back out.",
+"heat": "Low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Off the heat early",
+"text": "Turn off the heat while the eggs are mostly set but still glossy. They keep cooking on the plate. Finish with black pepper.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": "Soft eggs are only gently cooked. Use pasteurized eggs for anyone pregnant or with a weakened immune system."
+}
+]
+},
+{
+"key": "spinach-egg-stir-fry",
+"name": "Spinach & Egg Stir-fry",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 12,
+"blurb": "Tender greens and fluffy egg. The fastest way to eat a bag of spinach.",
+"note": null,
+"photo": {
+"file": "spinach-egg-stir-fry.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/菠菜炒鸡蛋"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/菠菜炒鸡蛋",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "spinach",
+"quantity": 5,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Blanch the spinach",
+"text": "Trim the roots and rinse well. Drop into boiling water for 20 seconds, drain and press out some of the water.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg pancake",
+"text": "Beat the eggs. Heat two-thirds of the oil, pour in the eggs and let them set for 15 seconds into a thin pancake, then cut into pieces with the spatula. Move to a plate.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Spinach",
+"text": "Add the rest of the oil, then the spinach. Stir-fry for 15 seconds.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Bring it together",
+"text": "Return the egg, add the salt and {{2 tbsp}} water, and toss for 10 seconds. Serve right away.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "zucchini-egg-stir-fry",
+"name": "Zucchini & Egg Stir-fry",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Soft zucchini, fluffy egg and a little tomato for a sweet-sour edge.",
+"note": null,
+"photo": {
+"file": "zucchini-egg-stir-fry.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/西葫芦炒鸡蛋"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/西葫芦炒鸡蛋",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "zucchini",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "tomato",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the tomato into small pieces. Halve the zucchini lengthwise and slice on an angle into 4 cm pieces. Beat the eggs.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Scramble",
+"text": "Heat half the oil, add the eggs and stir until set. Break into pieces and move to a bowl.",
+"heat": "Medium-high",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Tomato",
+"text": "Add the rest of the oil and the tomato. Cook until it softens and turns saucy.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Zucchini",
+"text": "Add the zucchini and salt and toss. Turn the heat down and let it cook until just tender, stirring once or twice.",
+"heat": "Low",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Return the eggs and toss for 15 seconds.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "hand-torn-cabbage",
+"name": "Hand-torn Cabbage with Pork",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 20,
+"blurb": "Hunan shou si bao cai: crisp-tender cabbage, crisp pork belly, a hit of vinegar.",
+"note": "The secret is a very hot pan and dry cabbage. Wet cabbage steams instead of searing.",
+"photo": {
+"file": "hand-torn-cabbage.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/手撕包菜"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/手撕包菜",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "cabbage",
+"quantity": 0.25,
+"unit": "head",
+"optional": false
+},
+{
+"key": "pork-belly",
+"quantity": 0.5,
+"unit": "serving",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "birds-eye-chili",
+"amount": 2,
+"unit": "pc",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Tear the cabbage",
+"text": "Cut out the hard core, then tear the leaves into bite-size pieces by hand. Rinse and drain very well.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Prep",
+"text": "Slice the pork belly thinly. Smash the garlic, slice the ginger and the chilies.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sear the cabbage",
+"text": "Heat half the oil until very hot. Add the cabbage, toss for 1 minute, add half the salt and keep tossing until the edges soften but the centers stay crisp. Move to a plate.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Crisp the pork",
+"text": "Add the rest of the oil and the pork. Fry until the fat renders and the edges turn golden and no pink remains.",
+"heat": "High",
+"minutes": 2,
+"c": 63,
+"f": 145,
+"label": "Pork, internal",
+"note": null
+},
+{
+"title": "Aromatics",
+"text": "Add the garlic, ginger and chilies for 30 seconds.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Return the cabbage. Splash the vinegar around the hot edge of the pan, add the cooking wine, soy sauce and remaining salt and toss hard for a minute.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "di-san-xian",
+"name": "Di San Xian",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 22,
+"blurb": "Northeastern \"three treasures\": eggplant, potato and pepper in a glossy garlic sauce.",
+"note": null,
+"photo": {
+"file": "di-san-xian.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/地三鲜"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/vegetable_dish/地三鲜",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "eggplant",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "potato",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "bell-pepper",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 3,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "doubanjiang",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Peel the potato. Cut the potato and eggplant into 3 cm chunks. Tear the pepper into pieces a little larger and pat it completely dry. Mince the garlic and ginger, slice the scallion.",
+"heat": null,
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Stir together the soy sauce, sugar, cornstarch and {{4 tbsp}} water.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry the potato",
+"text": "Heat most of the oil. Fry the potato, turning, until golden and a chopstick slides in easily. Lift out, leaving the oil.",
+"heat": "Medium",
+"minutes": 5,
+"c": 170,
+"f": 340,
+"label": "Oil, approx.",
+"note": null
+},
+{
+"title": "Fry the eggplant",
+"text": "Fry the eggplant until soft with browned edges. Lift out.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Blister the pepper",
+"text": "Add the pepper for 15 seconds, just until blistered, then lift out. Hold the lid like a shield: wet pepper spatters.",
+"heat": "Medium-high",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce base",
+"text": "Pour off all but about 1 tsp of oil. Add the scallion, ginger and half the garlic, then the doubanjiang, and stir until the oil turns red.",
+"heat": "Low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Glaze",
+"text": "Pour in the sauce and stir fast as it bubbles and thickens, about 10 seconds. Add all the vegetables and toss for 20 seconds. Off the heat, stir in the rest of the garlic.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tomato-egg-noodles",
+"name": "Tomato & Egg Noodle Soup",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Comforting noodles under a saucy tomato-and-egg topping.",
+"note": null,
+"photo": {
+"file": "tomato-egg-noodles.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/staple/西红柿鸡蛋挂面"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/staple/西红柿鸡蛋挂面",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "noodles",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "tomato",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "bell-pepper",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "garlic",
+"amount": 1,
+"unit": "clove",
+"optional": true
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the tomato into chunks and the pepper into small pieces. Slice the scallion, keeping white and green apart. Beat the egg.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Scramble",
+"text": "Heat the oil until hot, pour in the egg and stir until just set. Move to a bowl, leaving the oil behind.",
+"heat": "Medium-high",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Tomato sauce",
+"text": "Add the scallion whites and garlic, then the tomato and pepper. When the tomato releases juice, add the soy sauce and sugar.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Add water to just cover the tomato. Bring to a boil, add the egg, oyster sauce and salt, and simmer until saucy, stirring so it does not catch.",
+"heat": "Medium-low",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the noodles",
+"text": "Bring {{500 ml}} water to a boil and add the noodles. Each time it boils up, add a splash of cold water; after two or three times the noodles are cooked with no white core.",
+"heat": "High",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Lift the noodles into a bowl, spoon the tomato and egg over, and finish with scallion greens and sesame oil.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "shiitake-chicken",
+"name": "Shiitake Chicken",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 30,
+"blurb": "Cantonese xiang gu hua ji: tender thigh meat and shiitake in a glossy soy sauce.",
+"note": null,
+"photo": {
+"file": "shiitake-chicken.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/香菇滑鸡"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/香菇滑鸡",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "chicken-thigh",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "shiitake",
+"quantity": 5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "dark-soy",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "If using dried shiitake, soak them in warm water first and keep the water. Quarter the mushrooms. Cut the chicken into bite-size pieces. Slice the ginger and garlic, cut the scallion into lengths.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Marinate",
+"text": "Toss the chicken with the cooking wine, a third of the soy sauce, the dark soy and the salt.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Brown the chicken",
+"text": "Heat the oil and fry the chicken until golden on the outside. Move to a plate.",
+"heat": "Medium",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Mushrooms",
+"text": "In the same pan, fry the ginger, garlic and scallion whites until fragrant, then add the shiitake and toss for 20 seconds.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Return the chicken with {{120 ml}} water (or the mushroom soaking water), the sugar and the rest of the soy sauce. Simmer uncovered until the sauce is glossy and the chicken is cooked through.",
+"heat": "Medium",
+"minutes": 5,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Finish",
+"text": "Drizzle with sesame oil, scatter the scallion greens and serve with rice.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "pork-potato-slices",
+"name": "Pork & Potato Slices",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 25,
+"blurb": "Thin, tender pork and soft-edged potato slices. Simple and very rice-friendly.",
+"note": null,
+"photo": {
+"file": "pork-potato-slices.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/瘦肉土豆片"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/瘦肉土豆片",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "pork-loin",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "potato",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 2,
+"unit": "stalk",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "dark-soy",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Slice",
+"text": "Peel the potato and slice it about 2 mm thick. Slice the pork the same thickness. Cut the scallion into 1 cm pieces.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Marinate the pork",
+"text": "Toss the pork with the cornstarch, half the soy sauce and the dark soy.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Blanch the potato",
+"text": "Meanwhile boil the potato slices until just translucent at the edges. Do not let them go soft. Drain.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Pork",
+"text": "Heat the oil, add the pork and stir-fry until it changes color with no pink left. Add the scallion for 20 seconds.",
+"heat": "High",
+"minutes": 2,
+"c": 63,
+"f": 145,
+"label": "Pork, internal",
+"note": null
+},
+{
+"title": "Potato",
+"text": "Add the potato, the salt and the rest of the soy sauce. Stir-fry until the potato is tender and lightly golden in spots.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "wine-steamed-shrimp",
+"name": "Wine-steamed Shrimp",
+"cuisine": "Chinese",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Shell-on shrimp steamed in cooking wine over onion and ginger, with a sizzling soy-garlic dip.",
+"note": null,
+"photo": {
+"file": "wine-steamed-shrimp.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/aquatic/白灼虾"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/aquatic/白灼虾",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "shrimp",
+"quantity": 3,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "ginger",
+"amount": 3,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "vinegar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sesame-seeds",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Make a bed",
+"text": "Cut the onion into chunks and slice the ginger. Spread them over the bottom of a pan that has a tight lid.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Add the shrimp",
+"text": "Rinse the shrimp and drain. Devein if you like. Lay them on the onion and pour the cooking wine around them.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Steam",
+"text": "Cover. Cook on medium for 1 minute, then on low for 5 minutes, then turn off the heat and leave covered for 5 minutes. The shrimp should be pink and opaque all the way through.",
+"heat": "Low",
+"minutes": 11,
+"c": null,
+"f": null,
+"label": null,
+"note": "If your lid has a steam hole, give it an extra 30 seconds on medium."
+},
+{
+"title": "Dip",
+"text": "While it steams, mix the chopped scallion, minced garlic, soy sauce, vinegar and sesame seeds in a small heatproof bowl. Heat the oil until shimmering and pour it over: it should sizzle.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Pile the shrimp on a plate and peel as you eat, dipping each one.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "macau-minchi",
+"name": "Macau-style Minced Beef Rice",
+"cuisine": "Chinese",
+"flavor": "bold",
+"minutes": 25,
+"blurb": "Minchi: savory-sweet minced beef with onion over rice, topped with a soft egg.",
+"note": null,
+"photo": {
+"file": "macau-minchi.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/澳门湿版免治牛肉饭"
+},
+"source": {
+"name": "HowToCook",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/澳门湿版免治牛肉饭",
+"license": "Unlicense (public domain)"
+},
+"ingredients": [
+{
+"key": "ground-beef",
+"quantity": 1.5,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "ketchup",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "cornstarch",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "butter",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "dark-soy",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "cooking-wine",
+"amount": 2,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Marinate",
+"text": "Mix the beef with a third of the soy sauce, the sugar and half the pepper.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce and onion",
+"text": "Dice the onion. Stir together the rest of the soy sauce, the ketchup, cooking wine, cornstarch, dark soy and {{50 ml}} water.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg",
+"text": "Poach or fry the egg until the white is set and the yolk still soft. Set aside.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": "For a runny yolk, use pasteurized eggs if serving anyone pregnant or with a weakened immune system."
+},
+{
+"title": "Onion",
+"text": "Melt the butter and cook the onion until soft and fragrant.",
+"heat": "Low",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Beef",
+"text": "Add the beef, break it up and stir-fry until no pink remains.",
+"heat": "High",
+"minutes": 3,
+"c": 71,
+"f": 160,
+"label": "Ground meat, internal",
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Pour in the sauce and the rest of the pepper. Stir until thick and glossy.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Spoon over hot rice, top with the egg and scallion. Break the yolk and mix it in.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "oyakodon",
+"name": "Oyakodon",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Chicken and soft egg simmered in sweet dashi, over rice.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-thigh",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "dashi",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Slice the onion thinly. Cut the chicken into bite-size pieces. Beat the eggs lightly, just enough to break the yolks. Streaks are good.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer the broth",
+"text": "In a small pan combine {{120 ml}} water, the dashi, soy sauce, mirin and sugar. Add the onion and simmer until it softens.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the chicken",
+"text": "Add the chicken and simmer, turning once, until cooked through.",
+"heat": "Medium",
+"minutes": 6,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Add the egg",
+"text": "Pour two-thirds of the egg over, cover for 1 minute, then add the rest and cover for 30 seconds. Turn off the heat while the top is still soft.",
+"heat": "Medium-low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": "Prefer firm eggs? Keep it covered a minute longer."
+},
+{
+"title": "Serve",
+"text": "Slide everything over a bowl of hot rice and scatter the scallion.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "japanese-curry",
+"name": "Japanese Chicken Curry",
+"cuisine": "Japanese",
+"flavor": "bold",
+"minutes": 40,
+"blurb": "Thick, mellow, a little sweet. Pure comfort over rice.",
+"note": null,
+"photo": {
+"file": "japanese-curry.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/staple/日式咖喱饭"
+},
+"source": null,
+"ingredients": [
+{
+"key": "chicken-thigh",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "potato",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "carrot",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "curry-roux",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the chicken, potato and carrot into bite-size chunks. Slice the onion.",
+"heat": null,
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauté",
+"text": "Heat the oil in a pot. Cook the onion until soft, then add the chicken until the outside turns white.",
+"heat": "Medium",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Add the carrot, potato and {{200 ml}} water. Bring to a boil, skim off the foam, cover and simmer until the potato is tender.",
+"heat": "Medium-low",
+"minutes": 15,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Melt the roux",
+"text": "Turn off the heat. Break the roux into the pot and stir until fully melted. Adding it off the heat keeps it from lumping.",
+"heat": "Off",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Thicken",
+"text": "Simmer on low, stirring often so it does not catch, until thick. Serve over rice.",
+"heat": "Low",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "miso-soup",
+"name": "Miso Soup",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 10,
+"blurb": "Five quiet minutes: dashi, miso, tofu, scallion.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "silken-tofu",
+"quantity": 0.25,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "wakame",
+"quantity": 0.25,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "dashi",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "miso",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Soak the wakame in water if using. Cut the tofu into small cubes and slice the scallion.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Dashi",
+"text": "Bring {{250 ml}} water to a simmer with the dashi granules.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Tofu",
+"text": "Add the tofu and drained wakame and heat through.",
+"heat": "Medium-low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Miso",
+"text": "Turn the heat to its lowest. Hold the miso in a ladle, dip it into the broth and stir until dissolved. Do not let it boil after this or the flavor turns flat.",
+"heat": "Low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Pour into a bowl and top with the scallion.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "teriyaki-chicken",
+"name": "Teriyaki Chicken",
+"cuisine": "Japanese",
+"flavor": "bold",
+"minutes": 20,
+"blurb": "Crisp-skinned thigh in a shiny soy-mirin glaze.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-thigh",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Pat the chicken dry and prick the skin all over with a fork. Mix the soy sauce, mirin, cooking wine and sugar.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Crisp the skin",
+"text": "Heat the oil. Lay the chicken skin side down and cook without moving until the skin is deep golden, pressing it flat now and then.",
+"heat": "Medium",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook through",
+"text": "Flip, cover and cook until done.",
+"heat": "Medium-low",
+"minutes": 5,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Glaze",
+"text": "Wipe out the extra fat with a paper towel. Pour in the sauce and spoon it over the chicken as it bubbles, until thick and shiny.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Slice and serve with rice, spooning any glaze on top.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tamagoyaki",
+"name": "Tamagoyaki",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 12,
+"blurb": "Sweet rolled omelette, built one thin layer at a time.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 3,
+"unit": "pc",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "dashi",
+"amount": 0.25,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Mix",
+"text": "Beat the eggs with the sugar, soy sauce, salt, mirin, dashi and {{2 tbsp}} water until smooth but not foamy.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "First layer",
+"text": "Heat a pan and wipe it with an oiled paper towel. Pour in a thin layer. When the bottom is set but the top is still wet, roll it toward you.",
+"heat": "Medium-low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Build the layers",
+"text": "Push the roll to the far side and oil the pan again. Pour in another thin layer, lift the roll so egg runs underneath, and roll again. Repeat until the egg is used up.",
+"heat": "Medium-low",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Shape and slice",
+"text": "Wrap in a paper towel or bamboo mat for a couple of minutes to set the shape, then slice.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "gyudon",
+"name": "Gyudon",
+"cuisine": "Japanese",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Thin beef and onion simmered sweet and savory, over rice.",
+"note": null,
+"photo": {
+"file": "gyudon.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/staple/日式肥牛丼饭"
+},
+"source": null,
+"ingredients": [
+{
+"key": "beef-slices",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "dashi",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 2,
+"unit": "slice",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Slice the onion. Cut the beef into 5 cm pieces. Cut the ginger into thin strips if using.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer the onion",
+"text": "Combine {{100 ml}} water, the dashi, soy sauce, mirin, cooking wine and sugar in a small pan. Add the onion and simmer until soft.",
+"heat": "Medium",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the beef",
+"text": "Add the beef, separate it with chopsticks and skim off any foam. Simmer until no pink remains.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Spoon the beef and some broth over hot rice. Top with the ginger, scallion and a soft-poached or raw yolk if you like.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": "If topping with a raw yolk, use pasteurized eggs."
+}
+]
+},
+{
+"key": "yaki-udon",
+"name": "Yaki Udon",
+"cuisine": "Japanese",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Thick, chewy noodles stir-fried with pork and cabbage.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "udon",
+"quantity": 1,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "cabbage",
+"quantity": 0.125,
+"unit": "head",
+"optional": false
+},
+{
+"key": "pork-belly",
+"quantity": 0.5,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "carrot",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "shiitake",
+"quantity": 2,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Loosen the udon",
+"text": "Pour hot water over the udon or microwave it for a minute so the strands separate. Drain.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Prep",
+"text": "Slice the pork thinly. Cut the cabbage into bite-size pieces, the carrot into matchsticks, the mushrooms and scallion into slices.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Brown the pork",
+"text": "Heat the oil in a large pan and fry the pork until browned.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Vegetables",
+"text": "Add the carrot, cabbage and mushrooms and stir-fry until the cabbage wilts.",
+"heat": "Medium-high",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Noodles",
+"text": "Add the udon, soy sauce, oyster sauce and mirin. Toss until hot and evenly coated. Finish with the scallion and pepper.",
+"heat": "Medium-high",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "salmon-shioyaki",
+"name": "Salt-grilled Salmon",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Shioyaki: salmon, salt, heat. Crisp skin, juicy inside.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "salmon",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "lemon",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Salt",
+"text": "Sprinkle the salt over both sides of the salmon. Rest, then pat away the moisture that beads up. It takes the fishy smell with it.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Crisp the skin",
+"text": "Heat the oil in a nonstick pan. Lay the salmon skin side down and cook until the skin is crisp and the flesh is opaque two-thirds of the way up.",
+"heat": "Medium",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Flip and cook until it flakes easily.",
+"heat": "Medium-low",
+"minutes": 3,
+"c": 63,
+"f": 145,
+"label": "Fish, internal",
+"note": null
+},
+{
+"title": "Serve",
+"text": "Serve with a lemon wedge and rice.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "okonomiyaki",
+"name": "Okonomiyaki",
+"cuisine": "Japanese",
+"flavor": "bold",
+"minutes": 25,
+"blurb": "Savory cabbage pancake with bacon, sauce and mayo.",
+"note": "The sauce is a quick stand-in for bottled okonomiyaki sauce.",
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "cabbage",
+"quantity": 0.25,
+"unit": "head",
+"optional": false
+},
+{
+"key": "flour",
+"quantity": 0.5,
+"unit": "cup",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "bacon",
+"quantity": 3,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "ketchup",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "mayo",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "dashi",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Batter",
+"text": "Whisk the flour with {{80 ml}} water and the dashi until smooth, then whisk in the egg.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cabbage",
+"text": "Finely shred the cabbage and slice the scallion. Fold them into the batter. It should just coat the cabbage.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the first side",
+"text": "Heat the oil in a pan. Spread the mixture into a round about 2 cm thick. Lay the bacon on top. Cover and cook until the bottom is golden.",
+"heat": "Medium",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Flip",
+"text": "Slide the pancake onto a plate, invert it back into the pan and cook bacon side down until crisp and the center is set. Poke the middle: no wet batter.",
+"heat": "Medium",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Mix the ketchup, oyster sauce and sugar. Brush over the top and zigzag with mayo.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "kake-udon",
+"name": "Kake Udon",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 12,
+"blurb": "Udon in hot dashi broth. Add an egg for a full meal.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "udon",
+"quantity": 1,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "dashi",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Broth",
+"text": "Combine {{350 ml}} water, the dashi, soy sauce and mirin and bring to a simmer.",
+"heat": "Medium",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Poach the egg",
+"text": "If using an egg, crack it into the simmering broth and poach until the white is set.",
+"heat": "Medium-low",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Noodles",
+"text": "Meanwhile cook the udon in boiling water as the package says, usually 1 to 2 minutes for frozen. Drain.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Put the noodles in a bowl, ladle the broth and egg over and top with scallion and chili.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "nikujaga",
+"name": "Nikujaga",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 35,
+"blurb": "Beef and potatoes simmered in a gentle, sweet soy broth.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "beef-slices",
+"quantity": 0.75,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "potato",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "carrot",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "dashi",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "mirin",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "cooking-wine",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the potato into large chunks and rinse. Cut the carrot into chunks, the onion into wedges and the beef into 5 cm pieces.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Brown",
+"text": "Heat the oil in a pot. Cook the beef until it changes color, then add the onion, potato and carrot and toss for 2 minutes.",
+"heat": "Medium",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Add broth",
+"text": "Add {{250 ml}} water, the dashi, sugar, cooking wine and mirin. Bring to a boil and skim off the foam.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Add the soy sauce. Cover with a lid slightly smaller than the pot, or foil with a hole in it, and simmer gently until the potatoes are tender.",
+"heat": "Low",
+"minutes": 15,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Rest",
+"text": "Turn off the heat and let it sit. The potatoes soak up flavor as they cool.",
+"heat": "Off",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tuna-mayo-onigiri",
+"name": "Tuna Mayo Onigiri",
+"cuisine": "Japanese",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Rice triangles with creamy tuna inside, wrapped in crisp nori.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "canned-tuna",
+"quantity": 0.5,
+"unit": "can",
+"optional": false
+},
+{
+"key": "seaweed",
+"quantity": 2,
+"unit": "sheet",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "mayo",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Filling",
+"text": "Drain the tuna well and mix with the mayo and soy sauce.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Warm the rice",
+"text": "The rice must be warm to stick. Reheat leftovers covered with a splash of water until steaming.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Shape",
+"text": "Wet your hands and rub them with a pinch of the salt. Take half the rice, press a dent in it, add filling, cover and press into a triangle with firm, gentle squeezes. Repeat.",
+"heat": null,
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Wrap",
+"text": "Wrap each onigiri in nori just before eating so it stays crisp.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "kimchi-fried-rice",
+"name": "Kimchi Fried Rice",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Tangy, spicy rice with a runny egg on top.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "kimchi",
+"quantity": 0.5,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "bacon",
+"quantity": 2,
+"unit": "slice",
+"optional": true
+},
+{
+"key": "seaweed",
+"quantity": 1,
+"unit": "sheet",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "gochujang",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Chop the kimchi, saving its juice. Slice the scallion. Cut the bacon into small pieces if using.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry the kimchi",
+"text": "Heat the oil. Fry the bacon until the fat renders, then add the kimchi and fry until soft and slightly caramelized.",
+"heat": "Medium-high",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Add the rice",
+"text": "Add the rice, {{2 tbsp}} kimchi juice, the gochujang, soy sauce and sugar. Toss until the rice is hot and evenly red.",
+"heat": "Medium-high",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry an egg",
+"text": "In another pan fry the egg sunny side up until the white is set and the edges crisp.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Stir the sesame oil and scallion into the rice. Top with the egg and crumbled seaweed.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "bibimbap",
+"name": "Bibimbap",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 25,
+"blurb": "Rice topped with seasoned vegetables, beef and a fried egg. Mix it all up.",
+"note": null,
+"photo": {
+"file": "bibimbap.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/staple/韩式拌饭"
+},
+"source": null,
+"ingredients": [
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "spinach",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "carrot",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "bean-sprouts",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "ground-beef",
+"quantity": 0.5,
+"unit": "serving",
+"optional": true
+},
+{
+"key": "shiitake",
+"quantity": 2,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "gochujang",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 1,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sesame-seeds",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Sauce",
+"text": "Mix the gochujang with half the sesame oil, the sugar and 1 tsp water.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Blanch",
+"text": "Boil a pot of water. Blanch the bean sprouts for 2 minutes and lift out. Blanch the spinach for 30 seconds, rinse cold and squeeze dry. Season each with a little salt and sesame oil.",
+"heat": "High",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Carrot and mushrooms",
+"text": "Cut the carrot into matchsticks and slice the mushrooms. Sauté each with a little oil and a pinch of salt until just soft.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Beef",
+"text": "If using, fry the beef with the minced garlic and soy sauce until browned and no pink remains.",
+"heat": "Medium-high",
+"minutes": 4,
+"c": 71,
+"f": 160,
+"label": "Ground meat, internal",
+"note": null
+},
+{
+"title": "Fry an egg",
+"text": "Fry the egg sunny side up in the rest of the oil.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Assemble",
+"text": "Put the rice in a bowl, arrange the toppings in sections, add the egg and sauce. Mix everything together before eating.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "kimchi-jjigae",
+"name": "Kimchi Jjigae",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 30,
+"blurb": "Sour kimchi and pork belly stew. Best with old, very ripe kimchi.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "kimchi",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "pork-belly",
+"quantity": 0.5,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "firm-tofu",
+"quantity": 0.25,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "garlic",
+"amount": 1,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "gochujang",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Cut the kimchi and pork into bite-size pieces, saving the kimchi juice. Slice the onion, tofu and scallion. Mince the garlic.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry",
+"text": "Heat the sesame oil in a pot. Cook the pork until the fat renders, then add the kimchi and onion and fry until the kimchi softens.",
+"heat": "Medium",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Add {{300 ml}} water, the kimchi juice, garlic, chili flakes, gochujang and soy sauce. Bring to a boil, then simmer.",
+"heat": "Medium",
+"minutes": 12,
+"c": 63,
+"f": 145,
+"label": "Pork, internal",
+"note": null
+},
+{
+"title": "Tofu",
+"text": "Lay in the tofu and simmer a few more minutes. Taste: add the sugar if it is too sour.",
+"heat": "Medium-low",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Top with scallion and serve bubbling, with rice.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "gyeran-mari",
+"name": "Korean Egg Roll",
+"cuisine": "Korean",
+"flavor": "light",
+"minutes": 12,
+"blurb": "Gyeran-mari: rolled omelette flecked with scallion and carrot.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "carrot",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Mix",
+"text": "Finely chop the scallion and carrot. Beat with the eggs and salt.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "First layer",
+"text": "Oil a pan and pour in a third of the egg. When it is half set, roll it up from one side.",
+"heat": "Medium-low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Keep rolling",
+"text": "Push the roll to the edge, pour in another third, let it run under the roll and roll back over. Repeat with the rest.",
+"heat": "Medium-low",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Rest and slice",
+"text": "Let it rest for a couple of minutes so it holds together, then slice.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "bulgogi",
+"name": "Bulgogi",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 35,
+"blurb": "Sweet soy-garlic beef, quickly seared. Fruit in the marinade keeps it tender.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "beef-slices",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "apple",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "soy-sauce",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "honey",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sesame-seeds",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Marinade",
+"text": "Grate the apple if using. Mix with the soy sauce, sugar, honey, sesame oil, minced garlic and pepper.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Marinate",
+"text": "Toss the beef and sliced onion in the marinade. Rest at least 20 minutes, or overnight in the fridge.",
+"heat": null,
+"minutes": 20,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sear",
+"text": "Heat a pan until very hot. Spread the beef in a single layer, sear for 1 minute without moving, then toss until just cooked.",
+"heat": "High",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Top with scallion and sesame seeds. Serve with rice.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tteokbokki",
+"name": "Tteokbokki",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 20,
+"blurb": "Chewy rice cakes in a sweet, fiery gochujang sauce.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "rice-cakes",
+"quantity": 1.5,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "cabbage",
+"quantity": 0.125,
+"unit": "head",
+"optional": true
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "gochujang",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 1,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "dashi",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Soak and boil",
+"text": "If the rice cakes are hard or refrigerated, soak them in warm water. If adding an egg, boil it for 9 minutes, cool and peel.",
+"heat": null,
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "In a wide pan combine {{250 ml}} water, the dashi, gochujang, chili flakes, sugar, soy sauce and minced garlic. Bring to a boil.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Add the rice cakes and cabbage. Simmer, stirring often so they do not stick, until the rice cakes are soft and the sauce is thick.",
+"heat": "Medium",
+"minutes": 8,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Add the halved egg and scallion and toss for a minute.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "sundubu-jjigae",
+"name": "Soft Tofu Stew",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Sundubu-jjigae: silky tofu in a spicy broth, egg cracked in at the end.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "silken-tofu",
+"quantity": 0.5,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "shrimp",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Chili oil",
+"text": "In a small pot, cook the sesame oil, chopped onion and minced garlic gently, then stir in the chili flakes for 30 seconds. Do not let them burn.",
+"heat": "Low",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Broth",
+"text": "Add {{250 ml}} water, the soy sauce and fish sauce. Bring to a boil.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Tofu",
+"text": "Spoon in the tofu in big pieces and add the shrimp. Simmer until the shrimp are pink and opaque.",
+"heat": "Medium",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg",
+"text": "Crack the egg into the center, add the scallion and simmer for 1 minute. Taste and add salt if needed. Serve bubbling.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "jeyuk-bokkeum",
+"name": "Spicy Pork Stir-fry",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 30,
+"blurb": "Jeyuk bokkeum: pork in a sweet-hot gochujang glaze. Great in lettuce wraps.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "pork-belly",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "cabbage",
+"quantity": 0.125,
+"unit": "head",
+"optional": true
+},
+{
+"key": "lettuce",
+"quantity": 0.25,
+"unit": "head",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "gochujang",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 2,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "ginger",
+"amount": 1,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Marinate",
+"text": "Slice the pork thinly. Mix the gochujang, chili flakes, soy sauce, sugar, minced garlic and ginger, and toss with the pork.",
+"heat": null,
+"minutes": 15,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the pork",
+"text": "Heat the oil. Add the pork with all its marinade, spread it out and cook, stirring, until cooked through and caramelized at the edges.",
+"heat": "Medium-high",
+"minutes": 6,
+"c": 63,
+"f": 145,
+"label": "Pork, internal",
+"note": null
+},
+{
+"title": "Vegetables",
+"text": "Add the sliced onion and cabbage and cook until soft. Toss in the scallion and sesame oil.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Serve with rice, or wrapped in lettuce leaves.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "spinach-namul",
+"name": "Seasoned Spinach",
+"cuisine": "Korean",
+"flavor": "light",
+"minutes": 10,
+"blurb": "Sigeumchi namul: blanched spinach with garlic and sesame.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "spinach",
+"quantity": 2,
+"unit": "handful",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 1,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "sesame-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "sesame-seeds",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Blanch",
+"text": "Bring salted water to a boil. Add the spinach for 30 seconds only.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cool and squeeze",
+"text": "Rinse under cold water, then squeeze out as much water as you can. Cut into 5 cm lengths.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Season",
+"text": "Toss with the minced garlic, sesame oil, soy sauce and sesame seeds. Taste for salt.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "kimchi-ramyeon",
+"name": "Kimchi Ramyeon",
+"cuisine": "Korean",
+"flavor": "bold",
+"minutes": 10,
+"blurb": "Instant noodles made proper: kimchi, egg, a slice of cheese.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "ramen",
+"quantity": 1,
+"unit": "pack",
+"optional": false
+},
+{
+"key": "kimchi",
+"quantity": 0.5,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "cheese-slice",
+"quantity": 1,
+"unit": "slice",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "gochujang",
+"amount": 1,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Broth",
+"text": "Bring the water the package asks for (usually {{550 ml}}) to a boil with the chopped kimchi, the soup packet and the gochujang.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Noodles",
+"text": "Add the noodles and cook, loosening them with chopsticks.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg",
+"text": "Crack in the egg and leave it alone for a minute for a runny yolk, longer for firm.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Top",
+"text": "Lay the cheese slice on top, add the scallion and chili, and eat from the pot.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "pad-kra-pao",
+"name": "Pad Kra Pao",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Holy basil pork with chili and garlic, topped with a crispy fried egg.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "ground-pork",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "thai-basil",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "green-beans",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 2,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "birds-eye-chili",
+"amount": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "dark-soy",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Pound the garlic and chilies to a rough paste, or mince finely. Mix the oyster sauce, soy sauce, fish sauce, dark soy and sugar with {{1 tbsp}} water. Cut the beans small.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Crispy egg",
+"text": "Heat most of the oil until shimmering. Crack in the egg and spoon hot oil over it until the edges are lacy and crisp and the yolk is still runny. Lift out.",
+"heat": "Medium-high",
+"minutes": 2,
+"c": 180,
+"f": 350,
+"label": "Oil, approx.",
+"note": null
+},
+{
+"title": "Stir-fry",
+"text": "In the same pan add the garlic-chili paste for 15 seconds, then the pork. Break it up and fry until cooked. Add the beans for the last minute.",
+"heat": "High",
+"minutes": 4,
+"c": 71,
+"f": 160,
+"label": "Ground meat, internal",
+"note": null
+},
+{
+"title": "Sauce and basil",
+"text": "Pour in the sauce and toss. Turn off the heat and fold in the basil until it just wilts.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Spoon over rice and top with the egg.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "pad-thai",
+"name": "Pad Thai",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 30,
+"blurb": "Sweet, sour, salty rice noodles with shrimp, egg and peanuts.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "rice-noodles",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "shrimp",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "bean-sprouts",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 2,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "peanuts",
+"quantity": 0.25,
+"unit": "handful",
+"optional": true
+},
+{
+"key": "lime",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "firm-tofu",
+"quantity": 0.25,
+"unit": "pack",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "tamarind",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 2,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Soak the noodles",
+"text": "Soak the rice noodles in room-temperature water until bendy but still firm. They finish cooking in the pan.",
+"heat": null,
+"minutes": 20,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Stir the tamarind, fish sauce and sugar until the sugar dissolves. It should taste sweet, sour and salty in balance.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Shrimp",
+"text": "Heat the oil. Add the minced garlic for 10 seconds, then the shrimp and tofu. Cook until the shrimp turn pink, then push to one side.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg",
+"text": "Crack the egg into the empty side and scramble until almost set.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Noodles",
+"text": "Add the drained noodles and the sauce. Toss until the noodles are soft and the sauce is absorbed. Splash in water if they stick.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Toss in the bean sprouts and scallion for 30 seconds. Serve with peanuts, lime wedges and chili flakes.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tom-yum-goong",
+"name": "Tom Yum Soup",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 20,
+"blurb": "Hot and sour shrimp soup, bright with lime and lemongrass.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "shrimp",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "mushroom",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "chicken-stock",
+"quantity": 1.5,
+"unit": "cup",
+"optional": false
+},
+{
+"key": "lime",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "lemongrass",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "tomato",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "cilantro",
+"quantity": 0.25,
+"unit": "bunch",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "tom-yum",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "birds-eye-chili",
+"amount": 2,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Bruise the lemongrass with the back of a knife and cut into 5 cm pieces. Halve the mushrooms, cut the tomato into wedges and peel the shrimp.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Broth",
+"text": "Bring the stock to a boil with the lemongrass for 3 minutes, then stir in the tom yum paste.",
+"heat": "Medium-high",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Vegetables",
+"text": "Add the mushrooms and tomato and simmer.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Shrimp",
+"text": "Add the shrimp and cook just until pink and curled.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Finish",
+"text": "Turn off the heat. Add the fish sauce, lime juice, crushed chilies and sugar. Adding lime off the heat keeps it fresh. Top with cilantro.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "thai-green-curry",
+"name": "Thai Green Curry",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 30,
+"blurb": "Creamy coconut curry with chicken and soft eggplant.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-breast",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "coconut-milk",
+"quantity": 0.5,
+"unit": "can",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "eggplant",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "bell-pepper",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "thai-basil",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "green-curry",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Slice the chicken. Cut the eggplant into chunks and the pepper into strips.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fry the paste",
+"text": "Heat the oil with a few spoonfuls of the thick cream from the top of the coconut milk until the oil starts to separate. Add the curry paste and fry until fragrant.",
+"heat": "Medium",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Chicken",
+"text": "Add the chicken and stir to coat.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer",
+"text": "Pour in the rest of the coconut milk, {{60 ml}} water and the eggplant. Simmer until the chicken is cooked and the eggplant is tender.",
+"heat": "Medium-low",
+"minutes": 10,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Season",
+"text": "Add the fish sauce, sugar and pepper for 2 minutes. Turn off the heat, stir in the basil and serve with rice.",
+"heat": "Medium-low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "thai-basil-chicken",
+"name": "Thai Basil Chicken",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Gai pad krapow: chopped chicken with basil, chili and garlic.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-thigh",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "thai-basil",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "birds-eye-chili",
+"amount": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Chop the chicken into small pieces with a knife. Pound or mince the garlic and chilies. Slice the onion. Mix the sauces and sugar.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Aromatics",
+"text": "Heat the oil. Fry the garlic and chilies for 15 seconds.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Chicken",
+"text": "Add the chicken and onion and stir-fry until cooked through.",
+"heat": "High",
+"minutes": 4,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Sauce and basil",
+"text": "Add the sauce and toss. Turn off the heat and fold in the basil. Serve over rice, with a fried egg if you like.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "khao-pad",
+"name": "Thai Fried Rice",
+"cuisine": "Thai",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Khao pad: fried rice with egg, tomato and a squeeze of lime.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "tomato",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "chicken-breast",
+"quantity": 0.5,
+"unit": "serving",
+"optional": true
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "lime",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "cucumber",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Slice the onion, cut the tomato into wedges, slice the chicken thinly and mince the garlic.",
+"heat": null,
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Protein",
+"text": "Heat the oil. Fry the garlic and onion for 30 seconds, then the chicken until cooked through.",
+"heat": "High",
+"minutes": 3,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Egg",
+"text": "Push everything aside, crack in the egg and scramble until almost set.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Rice",
+"text": "Add the rice, fish sauce, soy sauce and sugar. Toss until every grain is hot. Add the tomato for the last minute.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Top with scallion. Serve with lime wedges and cucumber slices.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tom-kha-gai",
+"name": "Tom Kha Gai",
+"cuisine": "Thai",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Coconut chicken soup, gently sour and fragrant.",
+"note": "Traditionally made with galangal. Ginger is a common home substitute.",
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-breast",
+"quantity": 0.75,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "coconut-milk",
+"quantity": 0.5,
+"unit": "can",
+"optional": false
+},
+{
+"key": "mushroom",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "lime",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "chicken-stock",
+"quantity": 0.5,
+"unit": "cup",
+"optional": true
+},
+{
+"key": "lemongrass",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+},
+{
+"key": "cilantro",
+"quantity": 0.25,
+"unit": "bunch",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "ginger",
+"amount": 4,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "birds-eye-chili",
+"amount": 1,
+"unit": "pc",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Infuse",
+"text": "Bring the coconut milk, stock, bruised lemongrass and ginger to a gentle simmer.",
+"heat": "Medium-low",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Chicken",
+"text": "Add the thinly sliced chicken and simmer gently until cooked. Keep it at a low simmer so the coconut milk does not split.",
+"heat": "Medium-low",
+"minutes": 6,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Mushrooms",
+"text": "Add the mushrooms and cook until soft.",
+"heat": "Medium-low",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Season",
+"text": "Turn off the heat. Add the fish sauce, sugar, lime juice and crushed chili. Taste for balance and top with cilantro.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "khai-jiao",
+"name": "Thai Omelette",
+"cuisine": "Thai",
+"flavor": "light",
+"minutes": 10,
+"blurb": "Khai jiao: puffy, crisp-edged omelette fried in hot oil.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 3,
+"unit": "tbsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Beat",
+"text": "Beat the eggs with the fish sauce and 1 tsp water until frothy. Stir in sliced scallion.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Heat the oil",
+"text": "Heat the oil in a small wok or deep pan until very hot. A drop of egg should puff up right away.",
+"heat": "High",
+"minutes": 2,
+"c": 190,
+"f": 375,
+"label": "Oil, approx.",
+"note": null
+},
+{
+"title": "Fry",
+"text": "Pour the eggs into the center from a little height so they puff. Fry until the edges are brown and crisp, flip and cook the other side briefly.",
+"heat": "High",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Drain on a paper towel and serve over rice, with chili sauce if you like.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "larb-gai",
+"name": "Larb Gai",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 15,
+"blurb": "Warm chicken salad with lime, chili and lots of herbs.",
+"note": "A quick version. Traditional larb also has toasted rice powder and mint.",
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "ground-chicken",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "lime",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "scallion",
+"quantity": 1,
+"unit": "stalk",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "cilantro",
+"quantity": 0.25,
+"unit": "bunch",
+"optional": true
+},
+{
+"key": "lettuce",
+"quantity": 0.25,
+"unit": "head",
+"optional": true
+},
+{
+"key": "cooked-rice",
+"quantity": 1,
+"unit": "bowl",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "fish-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Prep",
+"text": "Thinly slice the onion, chop the scallion and cilantro, and squeeze the lime.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the chicken",
+"text": "Put the chicken in a pan with {{2 tbsp}} water. Break it up and cook until no pink remains.",
+"heat": "Medium",
+"minutes": 5,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Dress",
+"text": "Take off the heat and cool for 2 minutes. Add the fish sauce, lime juice, chili flakes and sugar and toss.",
+"heat": "Off",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Herbs",
+"text": "Fold in the onion, scallion and cilantro. Serve warm with lettuce cups and rice.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "pad-see-ew",
+"name": "Pad See Ew",
+"cuisine": "Thai",
+"flavor": "bold",
+"minutes": 30,
+"blurb": "Charred soy-glazed noodles with chicken, greens and egg.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "rice-noodles",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "chicken-breast",
+"quantity": 0.75,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "broccoli",
+"quantity": 0.25,
+"unit": "head",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "dark-soy",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "soy-sauce",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oyster-sauce",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "white-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Soak the noodles",
+"text": "Soak the dried rice noodles in warm water until pliable. Drain. Fresh wide noodles only need separating.",
+"heat": null,
+"minutes": 20,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Mix the dark soy, soy sauce, oyster sauce and sugar. Slice the chicken and cut the greens into bite-size pieces.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Chicken and greens",
+"text": "Heat the oil, fry the minced garlic for 10 seconds, then the chicken until cooked. Add the greens and toss for a minute.",
+"heat": "High",
+"minutes": 4,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Egg",
+"text": "Push everything aside, crack in the egg and scramble until almost set.",
+"heat": "High",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Char the noodles",
+"text": "Add the noodles and sauce. Toss, then let them sit for 30 seconds at a time so they char in spots. Finish with white pepper.",
+"heat": "High",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "creamy-mushroom-pasta",
+"name": "Creamy Mushroom Pasta",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Golden mushrooms, garlic and cream tossed with pasta.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "pasta",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "mushroom",
+"quantity": 1.5,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "heavy-cream",
+"quantity": 0.25,
+"unit": "cup",
+"optional": false
+},
+{
+"key": "parmesan",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+},
+{
+"key": "spinach",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "olive-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Boil the pasta",
+"text": "Cook the pasta in plenty of well-salted water, 1 minute less than the package says. Save {{60 ml}} pasta water, then drain.",
+"heat": "High",
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Brown the mushrooms",
+"text": "Meanwhile heat the butter and oil. Add the sliced mushrooms in one layer and leave them for 2 minutes, then stir and cook until golden.",
+"heat": "Medium-high",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Garlic",
+"text": "Lower the heat, add the minced garlic and cook for 30 seconds.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Pour in the cream and a splash of pasta water and simmer for a minute. Add the spinach to wilt.",
+"heat": "Medium",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toss",
+"text": "Add the pasta and parmesan and toss until glossy, loosening with pasta water. Finish with black pepper.",
+"heat": "Low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "garlic-butter-chicken",
+"name": "Garlic Butter Chicken",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Golden chicken breast basted in garlic butter.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-breast",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "lemon",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "spinach",
+"quantity": 1,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "butter",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Even it out",
+"text": "Press or pound the chicken to an even thickness of about 2 cm. Pat dry and season with the salt and pepper.",
+"heat": null,
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sear",
+"text": "Heat the oil until it shimmers. Lay in the chicken and leave it alone until golden underneath.",
+"heat": "Medium-high",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook through",
+"text": "Flip, lower the heat and cook until done.",
+"heat": "Medium",
+"minutes": 5,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Garlic butter",
+"text": "Add the butter and smashed garlic. Tilt the pan and spoon the foaming butter over the chicken. Squeeze in the lemon.",
+"heat": "Medium-low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Rest",
+"text": "Rest the chicken for 5 minutes, then slice. Wilt the spinach in the pan juices if using.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "tomato-pasta",
+"name": "Simple Tomato Pasta",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 25,
+"blurb": "Canned tomatoes, garlic and olive oil turned into a proper sauce.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "pasta",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "canned-tomato",
+"quantity": 0.5,
+"unit": "can",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "basil",
+"quantity": 0.25,
+"unit": "handful",
+"optional": true
+},
+{
+"key": "parmesan",
+"quantity": 0.5,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "olive-oil",
+"amount": 1.5,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Soften the onion",
+"text": "Heat the olive oil and cook the finely chopped onion until soft and sweet.",
+"heat": "Medium",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Garlic",
+"text": "Add the sliced garlic and chili flakes for 30 seconds.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Simmer the sauce",
+"text": "Add the tomatoes, crushing them with a spoon, plus the salt and sugar. Simmer until thick.",
+"heat": "Medium-low",
+"minutes": 15,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook the pasta",
+"text": "Meanwhile boil the pasta in salted water until al dente. Save a splash of pasta water.",
+"heat": "High",
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toss",
+"text": "Toss the pasta with the sauce and a splash of pasta water. Finish with torn basil and parmesan.",
+"heat": "Low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "shakshuka",
+"name": "Shakshuka",
+"cuisine": "Western",
+"flavor": "bold",
+"minutes": 30,
+"blurb": "Eggs poached in spiced tomato and pepper sauce. Bread for dipping.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "canned-tomato",
+"quantity": 0.5,
+"unit": "can",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "bell-pepper",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "bread",
+"quantity": 2,
+"unit": "slice",
+"optional": true
+},
+{
+"key": "cilantro",
+"quantity": 0.25,
+"unit": "bunch",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "olive-oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "cumin",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "paprika",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Soften",
+"text": "Heat the oil in a small pan. Cook the sliced onion and pepper until soft.",
+"heat": "Medium",
+"minutes": 7,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Spice",
+"text": "Add the garlic, cumin, paprika and chili flakes and cook until fragrant.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sauce",
+"text": "Add the tomatoes and salt and simmer until thick enough to hold a well.",
+"heat": "Medium-low",
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Eggs",
+"text": "Make two wells and crack an egg into each. Cover and cook until the whites are set and the yolks still soft.",
+"heat": "Low",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": "Cook a few minutes longer for fully set yolks."
+},
+{
+"title": "Serve",
+"text": "Scatter cilantro and serve straight from the pan with bread.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "spinach-omelette",
+"name": "Spinach Omelette",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 10,
+"blurb": "Soft French-style omelette folded around spinach and cheese.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "egg",
+"quantity": 3,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "spinach",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "cheese-slice",
+"quantity": 1,
+"unit": "slice",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Wilt the spinach",
+"text": "Melt half the butter and wilt the spinach. Set aside.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Beat",
+"text": "Beat the eggs with the salt and pepper until no streaks remain.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook",
+"text": "Melt the rest of the butter. Pour in the eggs and stir with a spatula while shaking the pan until mostly set but still glossy on top.",
+"heat": "Medium-low",
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Fill and fold",
+"text": "Lay the spinach and cheese over one half, fold the other half over and slide onto a plate.",
+"heat": "Low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "grilled-cheese",
+"name": "Grilled Cheese",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 10,
+"blurb": "Crisp, buttery bread and fully melted cheese. Low and slow is the trick.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "bread",
+"quantity": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "cheese-slice",
+"quantity": 2,
+"unit": "slice",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Assemble",
+"text": "Butter one side of each bread slice. Put the cheese between them, buttered sides out.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "First side",
+"text": "Cook in a pan, covered, until the bottom is deep golden.",
+"heat": "Medium-low",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Second side",
+"text": "Flip and cook until golden and the cheese is completely melted.",
+"heat": "Medium-low",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Rest for a minute so the cheese settles, then cut in half.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "lemon-spinach-pasta",
+"name": "Lemon Spinach Pasta",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 18,
+"blurb": "Bright, zesty and creamy without any cream.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "pasta",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "spinach",
+"quantity": 1.5,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "lemon",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "parmesan",
+"quantity": 0.5,
+"unit": "handful",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "olive-oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": true
+},
+{
+"key": "chili-flakes",
+"amount": 1,
+"unit": "pinch",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Boil the pasta",
+"text": "Cook the pasta in salted water until al dente. Save {{80 ml}} pasta water, then drain.",
+"heat": "High",
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Zest and juice",
+"text": "Zest the lemon, then squeeze the juice.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Garlic",
+"text": "Warm the olive oil and butter with the sliced garlic and chili flakes until the garlic is pale gold.",
+"heat": "Medium-low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Spinach",
+"text": "Add the spinach and stir until wilted.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toss",
+"text": "Add the pasta, zest, juice, grated parmesan and a splash of pasta water. Toss hard until a creamy sauce forms. Season with pepper.",
+"heat": "Low",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "pan-seared-salmon",
+"name": "Pan-seared Salmon",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Crisp skin, butter-basted, lemon to finish.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "salmon",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "lemon",
+"quantity": 0.5,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "asparagus",
+"quantity": 0.5,
+"unit": "bunch",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "olive-oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 1,
+"unit": "clove",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Season",
+"text": "Pat the salmon very dry and season with the salt and pepper.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Skin side",
+"text": "Heat the oil. Lay the salmon skin side down and press for 10 seconds so it stays flat. Cook until the skin is crisp and the flesh is opaque two-thirds up.",
+"heat": "Medium-high",
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Baste",
+"text": "Flip, add the butter and smashed garlic and spoon the butter over the fish until done.",
+"heat": "Medium",
+"minutes": 2,
+"c": 63,
+"f": 145,
+"label": "Fish, internal",
+"note": null
+},
+{
+"title": "Asparagus",
+"text": "Move the salmon to a plate. Cook the asparagus in the pan butter until bright and tender.",
+"heat": "Medium",
+"minutes": 4,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Squeeze the lemon over everything.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "steak-garlic-butter",
+"name": "Steak with Garlic Butter",
+"cuisine": "Western",
+"flavor": "bold",
+"minutes": 35,
+"blurb": "A proper crust, a butter baste and a real rest.",
+"note": null,
+"photo": {
+"file": "steak-garlic-butter.webp",
+"source": "HowToCook (Anduin2017)",
+"license": "Unlicense (public domain)",
+"url": "https://github.com/Anduin2017/HowToCook/tree/master/dishes/meat_dish/牛排"
+},
+"source": null,
+"ingredients": [
+{
+"key": "steak",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "mushroom",
+"quantity": 1,
+"unit": "handful",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "salt",
+"amount": 0.75,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 2,
+"unit": "clove",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Prepare",
+"text": "Take the steak out of the fridge 20 minutes ahead. Pat very dry and season generously with the salt and pepper.",
+"heat": null,
+"minutes": 20,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Sear",
+"text": "Heat a heavy pan until the oil just starts to smoke. Sear the steak, flipping every minute, until a deep crust forms.",
+"heat": "High",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Baste",
+"text": "Lower the heat, add the butter and smashed garlic and spoon the foaming butter over the steak.",
+"heat": "Medium",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Check doneness",
+"text": "Use a thermometer in the thickest part. 57°C / 135°F is a medium-rare target.",
+"heat": null,
+"minutes": 1,
+"c": 57,
+"f": 135,
+"label": "Medium-rare doneness",
+"note": "This is a doneness preference. USDA food-safety guidance for whole beef cuts is 63°C / 145°F followed by a 3-minute rest."
+},
+{
+"title": "Rest",
+"text": "Rest the steak for 5 minutes. Cook the mushrooms in the pan juices meanwhile, then slice the steak against the grain.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "carbonara",
+"name": "Spaghetti Carbonara",
+"cuisine": "Western",
+"flavor": "bold",
+"minutes": 20,
+"blurb": "Egg, cheese, crisp bacon and black pepper. No cream needed.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "pasta",
+"quantity": 1,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "bacon",
+"quantity": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "parmesan",
+"quantity": 0.5,
+"unit": "handful",
+"optional": false
+}
+],
+"seasonings": [
+{
+"key": "black-pepper",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.5,
+"unit": "tsp",
+"optional": false
+}
+],
+"steps": [
+{
+"title": "Boil the pasta",
+"text": "Cook the pasta in salted water until al dente. Save {{80 ml}} pasta water before draining.",
+"heat": "High",
+"minutes": 10,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Egg mix",
+"text": "Whisk one whole egg and one yolk per serving with the grated parmesan and lots of black pepper.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Bacon",
+"text": "Cut the bacon into strips and cook in a dry pan until crisp and the fat has rendered. Turn off the heat.",
+"heat": "Medium",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toss off the heat",
+"text": "Add the pasta and {{3 tbsp}} pasta water to the bacon pan. Wait 30 seconds, pour in the egg mix and toss fast until creamy. If it is runny, put it over the lowest heat for 15 to 30 seconds while tossing.",
+"heat": "Off",
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": "The eggs are only gently cooked. Use pasteurized eggs for anyone pregnant or with a weakened immune system."
+}
+]
+},
+{
+"key": "chicken-quesadilla",
+"name": "Chicken Quesadilla",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 20,
+"blurb": "Crisp tortilla, melty cheese, spiced chicken.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "tortilla",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "chicken-breast",
+"quantity": 0.5,
+"unit": "serving",
+"optional": false
+},
+{
+"key": "mozzarella",
+"quantity": 1,
+"unit": "handful",
+"optional": false
+},
+{
+"key": "bell-pepper",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "onion",
+"quantity": 0.25,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "oil",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 1,
+"unit": "pinch",
+"optional": false
+},
+{
+"key": "cumin",
+"amount": 0.25,
+"unit": "tsp",
+"optional": true
+},
+{
+"key": "paprika",
+"amount": 0.25,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Cook the chicken",
+"text": "Slice the chicken into strips and season with the salt, cumin and paprika. Cook in the oil until no longer pink inside.",
+"heat": "Medium-high",
+"minutes": 6,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": null
+},
+{
+"title": "Vegetables",
+"text": "Add the sliced pepper and onion and cook until soft.",
+"heat": "Medium-high",
+"minutes": 3,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Assemble",
+"text": "Cover half of each tortilla with cheese, then the filling, then a little more cheese. Fold over.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Toast",
+"text": "Wipe out the pan. Cook the quesadillas until crisp and the cheese is melted, about 3 minutes per side.",
+"heat": "Medium-low",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Rest for a minute, then cut into wedges.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "french-toast",
+"name": "French Toast",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 15,
+"blurb": "Golden, custardy slices. Stale bread is perfect here.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "bread",
+"quantity": 2,
+"unit": "slice",
+"optional": false
+},
+{
+"key": "egg",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "milk",
+"quantity": 0.25,
+"unit": "cup",
+"optional": false
+},
+{
+"key": "banana",
+"quantity": 1,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "butter",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "sugar",
+"amount": 1,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "honey",
+"amount": 1,
+"unit": "tbsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Custard",
+"text": "Whisk the egg, milk and sugar in a shallow dish.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Soak",
+"text": "Soak each slice for 15 to 20 seconds per side.",
+"heat": null,
+"minutes": 2,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Cook",
+"text": "Melt the butter and cook the slices until golden on both sides and the center is no longer wet.",
+"heat": "Medium-low",
+"minutes": 6,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Serve",
+"text": "Top with sliced fruit and honey.",
+"heat": null,
+"minutes": 1,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+},
+{
+"key": "sheet-pan-chicken",
+"name": "Roast Chicken Thighs & Potatoes",
+"cuisine": "Western",
+"flavor": "light",
+"minutes": 50,
+"blurb": "One tray, crisp skin, golden potatoes. The oven does the work.",
+"note": null,
+"photo": null,
+"source": null,
+"ingredients": [
+{
+"key": "chicken-thigh",
+"quantity": 2,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "potato",
+"quantity": 1,
+"unit": "pc",
+"optional": false
+},
+{
+"key": "onion",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+},
+{
+"key": "lemon",
+"quantity": 0.5,
+"unit": "pc",
+"optional": true
+}
+],
+"seasonings": [
+{
+"key": "olive-oil",
+"amount": 1,
+"unit": "tbsp",
+"optional": false
+},
+{
+"key": "salt",
+"amount": 0.75,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "black-pepper",
+"amount": 0.25,
+"unit": "tsp",
+"optional": false
+},
+{
+"key": "garlic",
+"amount": 3,
+"unit": "clove",
+"optional": false
+},
+{
+"key": "paprika",
+"amount": 0.5,
+"unit": "tsp",
+"optional": true
+}
+],
+"steps": [
+{
+"title": "Preheat",
+"text": "Heat the oven.",
+"heat": "Oven",
+"minutes": 10,
+"c": 220,
+"f": 425,
+"label": "Oven",
+"note": null
+},
+{
+"title": "Prep the tray",
+"text": "Cut the potatoes into 3 cm chunks and the onion into wedges. Toss with half the oil, salt and pepper. Rub the chicken with the rest and the paprika. Lay the chicken skin side up with the potatoes and whole garlic cloves around it.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+},
+{
+"title": "Roast",
+"text": "Roast until the skin is crisp and the potatoes are golden.",
+"heat": "Oven",
+"minutes": 35,
+"c": 74,
+"f": 165,
+"label": "Chicken, internal",
+"note": "Thighs stay juicy well past this, up to about 80°C / 175°F."
+},
+{
+"title": "Rest",
+"text": "Rest for 5 minutes and squeeze the lemon over everything.",
+"heat": null,
+"minutes": 5,
+"c": null,
+"f": null,
+"label": null,
+"note": null
+}
+]
+}
+]
+}
