@@ -1,0 +1,47 @@
+<% content_for(:title, "History") %>
+
+<div class="page-head">
+  <div>
+    <p class="eyebrow">Cooking history</p>
+    <h1 class="display"><%= pluralize(@list_of_cooks.size, "meal") %> cooked</h1>
+  </div>
+</div>
+
+<% if @list_of_cooks.empty? %>
+  <div class="empty card">
+    <p><strong>Nothing yet.</strong></p>
+    <p class="muted">Press “I cooked this” on any recipe and it shows up here.</p>
+  </div>
+<% else %>
+  <div class="two-col">
+    <section class="card panel" aria-labelledby="cuisine-h">
+      <h2 id="cuisine-h">By cuisine</h2>
+      <% max = @by_cuisine.map(&:last).max %>
+      <ul class="bars">
+        <% @by_cuisine.each do |cuisine, n| %>
+          <li>
+            <span class="bar-label"><%= cuisine %></span>
+            <span class="bar"><span style="width: <%= (n * 100.0 / max).round %>%"></span></span>
+            <span class="bar-n"><%= n %></span>
+          </li>
+        <% end %>
+      </ul>
+    </section>
+
+    <section aria-labelledby="log-h">
+      <h2 id="log-h" class="sr-only">All meals</h2>
+      <ul class="log">
+        <% @list_of_cooks.each do |cook| %>
+          <li class="log-row card">
+            <%= recipe_image(cook.recipe, css_class: "log-img") %>
+            <div class="log-text">
+              <a href="/recipes/<%= cook.recipe_id %>" class="log-name"><%= cook.recipe.name %></a>
+              <span class="muted small"><%= cook.created_at.strftime("%a %b %-d, %-l:%M %p") %> · <%= cook.recipe.cuisine %></span>
+            </div>
+            <a href="/delete_cook/<%= cook.id %>" class="shelf-remove" aria-label="Remove this entry">Remove</a>
+          </li>
+        <% end %>
+      </ul>
+    </section>
+  </div>
+<% end %>

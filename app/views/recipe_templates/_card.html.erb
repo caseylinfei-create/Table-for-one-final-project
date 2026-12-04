@@ -1,0 +1,17 @@
+<%# One recipe in a list. Local: match (a RecipeMatch) %>
+<% recipe = match.recipe %>
+<a href="/recipes/<%= recipe.id %>" class="card recipe-card">
+  <%= recipe_image(recipe) %>
+  <div class="recipe-card-body">
+    <p class="eyebrow"><%= recipe.cuisine %> · <%= recipe.minutes %> min</p>
+    <h3 class="recipe-card-title"><%= recipe.name %></h3>
+    <div class="meter" aria-hidden="true"><span style="width: <%= match.percent %>%"></span></div>
+    <p class="recipe-card-meta">
+      <span class="tag <%= match.ready? ? "tag--ok" : (match.to_get.size <= 2 ? "tag--warn" : "") %>"><%= match.verdict %></span>
+      <span class="muted"><%= match.percent %>% of ingredients</span>
+    </p>
+    <% if match.to_get.any? %>
+      <p class="recipe-card-missing">Need: <%= match.to_get.first(3).map { |l| l.ingredient.name.downcase }.to_sentence %><%= "…" if match.to_get.size > 3 %></p>
+    <% end %>
+  </div>
+</a>

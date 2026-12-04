@@ -1,0 +1,33 @@
+<% content_for(:title, "Ingredients") %>
+
+<div class="page-head">
+  <div>
+    <p class="eyebrow">Catalog</p>
+    <h1 class="display">Every ingredient</h1>
+    <p class="muted">Tap “Add” to put one in your fridge. Open one to see what you can make with it.</p>
+  </div>
+</div>
+
+<% @groups.each do |category, ingredients| %>
+  <section class="section">
+    <h2 class="shelf-label"><%= Ingredient::CATEGORY_LABELS.fetch(category, category) %></h2>
+    <ul class="catalog">
+      <% ingredients.each do |ingredient| %>
+        <li class="catalog-item <%= "is-owned" if @owned.key?(ingredient.id) %>">
+          <a href="/ingredients/<%= ingredient.id %>"><%= ingredient.name %></a>
+          <% if @owned.key?(ingredient.id) %>
+            <span class="tag tag--ok"><%= ingredient.seasoning? ? "Have" : format_amount(@owned[ingredient.id], ingredient.unit) %></span>
+          <% else %>
+            <form action="/insert_pantry_item" method="post">
+              <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+              <input type="hidden" name="ingredient_id_param" value="<%= ingredient.id %>">
+              <input type="hidden" name="quantity_param" value="1">
+              <input type="hidden" name="back_to" value="/ingredients">
+              <button class="btn btn--soft btn--sm" aria-label="Add <%= ingredient.name %>">Add</button>
+            </form>
+          <% end %>
+        </li>
+      <% end %>
+    </ul>
+  </section>
+<% end %>

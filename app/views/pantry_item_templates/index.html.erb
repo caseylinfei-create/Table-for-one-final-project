@@ -1,0 +1,71 @@
+<% content_for(:title, "My fridge") %>
+
+<div class="page-head">
+  <div>
+    <p class="eyebrow">My fridge</p>
+    <h1 class="display">What do you have?</h1>
+    <p class="muted">Amounts are rough on purpose: “2 eggs”, “½ a cabbage”. Cooking a recipe takes what it used out automatically.</p>
+  </div>
+</div>
+
+<div class="two-col">
+  <section class="card panel" aria-labelledby="add-h">
+    <h2 id="add-h">Add groceries</h2>
+    <form action="/insert_pantry_item" method="post" class="stack">
+      <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+      <label for="ingredient_id_box">Ingredient</label>
+      <select id="ingredient_id_box" name="ingredient_id_param" required>
+        <option value="">Choose…</option>
+        <% @addable_ingredients.each do |category, ingredients| %>
+          <optgroup label="<%= Ingredient::CATEGORY_LABELS.fetch(category, category) %>">
+            <% ingredients.each do |ingredient| %>
+              <option value="<%= ingredient.id %>"><%= ingredient.name %><%= " (#{ingredient.unit})" if ingredient.unit.present? %></option>
+            <% end %>
+          </optgroup>
+        <% end %>
+      </select>
+
+      <label for="quantity_box">How many?</label>
+      <input id="quantity_box" type="number" name="quantity_param" value="1" min="0.25" step="0.25" inputmode="decimal">
+      <p class="muted small">Seasonings just need to be on the shelf; the amount is ignored.</p>
+
+      <button class="btn btn--primary">Put it in</button>
+    </form>
+    <p class="small"><a href="/ingredients">Browse every ingredient →</a></p>
+  </section>
+
+  <section class="fridge" aria-labelledby="fridge-h">
+    <h2 id="fridge-h" class="sr-only">In your fridge</h2>
+    <% if @list_of_pantry_items.empty? %>
+      <div class="empty card">
+        <p><strong>Your fridge is empty.</strong></p>
+        <p class="muted">Add what you bought this week. Even three things is enough to get ideas.</p>
+      </div>
+    <% end %>
+
+    <% @groups.each do |category, items| %>
+      <div class="shelf">
+        <h3 class="shelf-label"><%= Ingredient::CATEGORY_LABELS.fetch(category, category) %> <span class="muted">(<%= items.size %>)</span></h3>
+        <ul class="shelf-list">
+          <% items.each do |item| %>
+            <% ing = item.ingredient %>
+            <li class="shelf-row">
+              <a href="/ingredients/<%= ing.id %>" class="shelf-name"><%= ing.name %></a>
+              <% if ing.seasoning? %>
+                <span class="tag tag--ok">On the shelf</span>
+              <% else %>
+                <form action="/modify_pantry_item/<%= item.id %>" method="post" class="qty">
+                  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+                  <button name="quantity_param" value="<%= [item.quantity - 1, 0].max %>" class="qty-btn" aria-label="One less <%= ing.name %>">−</button>
+                  <span class="qty-value"><%= format_amount(item.quantity, ing.unit) %></span>
+                  <button name="quantity_param" value="<%= item.quantity + 1 %>" class="qty-btn" aria-label="One more <%= ing.name %>">+</button>
+                </form>
+              <% end %>
+              <a href="/delete_pantry_item/<%= item.id %>" class="shelf-remove" aria-label="Remove <%= ing.name %>">Remove</a>
+            </li>
+          <% end %>
+        </ul>
+      </div>
+    <% end %>
+  </section>
+</div>

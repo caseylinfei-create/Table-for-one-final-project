@@ -1,0 +1,32 @@
+<% content_for(:title, "Profile") %>
+
+<div class="page-head">
+  <div>
+    <p class="eyebrow">Profile</p>
+    <h1 class="display">Pick your chef</h1>
+    <p class="muted">Your chef keeps you company on the kitchen page.</p>
+  </div>
+</div>
+
+<form action="/modify_profile" method="post" class="stack">
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+  <label for="name_box">Your name</label>
+  <input id="name_box" type="text" name="name_param" value="<%= current_user.name %>" placeholder="What should the chef call you?" class="input-md">
+
+  <fieldset class="chef-picker">
+    <legend>Chef</legend>
+    <% User::CHEFS.each do |key, title| %>
+      <label class="chef-option">
+        <input type="radio" name="chef_param" value="<%= key %>" <%= "checked" if current_user.chef == key %>>
+        <%= image_tag("chefs/#{key}.webp", { :alt => "", :class => "chef-option-img" }) %>
+        <span><%= title %></span>
+      </label>
+    <% end %>
+  </fieldset>
+
+  <div class="actions">
+    <button class="btn btn--primary">Save</button>
+    <a href="/users/edit" class="btn btn--ghost">Email & password</a>
+  </div>
+</form>

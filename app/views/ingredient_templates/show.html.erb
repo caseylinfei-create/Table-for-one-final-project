@@ -1,0 +1,39 @@
+<% content_for(:title, @the_ingredient.name) %>
+
+<p class="back"><a href="/ingredients">← All ingredients</a></p>
+
+<div class="page-head">
+  <div>
+    <p class="eyebrow"><%= @the_ingredient.category_label %></p>
+    <h1 class="display"><%= @the_ingredient.name %></h1>
+    <% if @my_item %>
+      <p class="lead">You have <strong><%= @the_ingredient.seasoning? ? "it on the shelf" : format_amount(@my_item.quantity, @the_ingredient.unit) %></strong>. Here’s how to use it up.</p>
+    <% else %>
+      <p class="lead">Not in your fridge.</p>
+      <form action="/insert_pantry_item" method="post" class="inline-form">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+        <input type="hidden" name="ingredient_id_param" value="<%= @the_ingredient.id %>">
+        <input type="hidden" name="back_to" value="/ingredients/<%= @the_ingredient.id %>">
+        <% unless @the_ingredient.seasoning? %>
+          <label for="q" class="sr-only">Quantity</label>
+          <input id="q" type="number" name="quantity_param" value="1" min="0.25" step="0.25" class="input-sm">
+          <span class="muted"><%= @the_ingredient.unit %></span>
+        <% end %>
+        <button class="btn btn--primary btn--sm">Add to my fridge</button>
+      </form>
+    <% end %>
+  </div>
+</div>
+
+<section class="section">
+  <h2>Recipes with <%= @the_ingredient.name.downcase %> (<%= @matches.size %>)</h2>
+  <% if @matches.empty? %>
+    <p class="muted">No recipes use this yet.</p>
+  <% else %>
+    <div class="grid">
+      <% @matches.each do |match| %>
+        <%= render({ :partial => "recipe_templates/card", :locals => { :match => match } }) %>
+      <% end %>
+    </div>
+  <% end %>
+</section>

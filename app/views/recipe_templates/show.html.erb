@@ -1,0 +1,106 @@
+<% content_for(:title, @the_recipe.name) %>
+<% m = @match %>
+
+<p class="back"><a href="/recipes">← All recipes</a></p>
+
+<article class="recipe">
+  <header class="recipe-head">
+    <%= recipe_image(@the_recipe, css_class: "recipe-photo") %>
+    <div class="recipe-intro">
+      <p class="eyebrow"><%= @the_recipe.cuisine %> · <%= @the_recipe.flavor.to_s.capitalize %> · <%= @the_recipe.minutes %> min · Serves 1</p>
+      <h1 class="display"><%= @the_recipe.name %></h1>
+      <p class="lead"><%= @the_recipe.blurb %></p>
+      <p>
+        <span class="tag <%= m.ready? ? "tag--ok" : "tag--warn" %>"><%= m.verdict %></span>
+        <span class="muted"><%= m.percent %>% of ingredients on hand</span>
+      </p>
+
+      <form action="/insert_cook" method="post" class="cook-form">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+        <input type="hidden" name="recipe_id_param" value="<%= @the_recipe.id %>">
+        <button class="btn btn--primary">I cooked this</button>
+        <span class="muted small">Takes the ingredients out of your fridge and adds it to your history.</span>
+      </form>
+      <% if @my_cooks.any? %>
+        <p class="muted small">You’ve made this <%= pluralize(@my_cooks.size, "time") %>, last <%= time_ago_in_words(@my_cooks.first.created_at) %> ago.</p>
+      <% end %>
+    </div>
+  </header>
+
+  <div class="recipe-body">
+    <section class="ticket" aria-labelledby="ing-h">
+      <h2 id="ing-h" class="ticket-title">What goes in</h2>
+
+      <% [["On hand", m.on_hand, "have"], ["To get", m.to_get, "get"], ["If you have it", m.optional_missing, "opt"]].each do |label, lines, key| %>
+        <% next if lines.empty? %>
+        <div class="tk-group tk-group--<%= key %>">
+          <p class="tk-label">
+            <span><%= label %></span>
+            <% if key == "get" %><span class="tk-stamp"><%= lines.size %> to buy</span><% end %>
+          </p>
+          <ul class="tk-list">
+            <% lines.each do |l| %>
+              <li class="tk-row">
+                <a class="tk-name" href="/ingredients/<%= l.ingredient.id %>"><%= l.ingredient.name %></a>
+                <span class="tk-lead" aria-hidden="true"></span>
+                <span class="tk-qty">
+                  <%= format_amount(l.need, l.recipe_ingredient.display_unit) %>
+                  <% if l.status == :short %><small>have <%= format_amount(l.have, nil) %></small><% end %>
+                </span>
+              </li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+
+      <% if m.seasonings.any? %>
+        <div class="tk-group tk-group--sea">
+          <p class="tk-label"><span>Seasonings</span></p>
+          <ul class="tk-list">
+            <% m.seasonings.each do |l| %>
+              <% state = l.status == :have ? "have" : (l.optional? ? "opt" : "need") %>
+              <li class="tk-row is-<%= state %>">
+                <span class="tk-mark" aria-hidden="true"><%= "✓" if state == "have" %></span>
+                <span class="tk-name"><%= l.ingredient.name %></span>
+                <span class="tk-lead" aria-hidden="true"></span>
+                <span class="tk-qty">
+                  <%= format_amount(l.need, l.recipe_ingredient.display_unit) %>
+                  <% if state != "have" %><small><%= state == "need" ? "need" : "optional" %></small><% end %>
+                </span>
+              </li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+    </section>
+
+    <section class="steps" aria-labelledby="steps-h">
+      <h2 id="steps-h">Steps</h2>
+      <ol class="step-list">
+        <% @the_recipe.recipe_steps.each do |step| %>
+          <li class="step">
+            <div class="step-head">
+              <h3><%= step.title %></h3>
+              <p class="step-meta">
+                <% if step.heat.present? %><span class="tag"><%= step.heat %></span><% end %>
+                <% if step.minutes.present? %><span class="tag"><%= step.minutes %> min</span><% end %>
+                <% if step.temperature.present? %><span class="tag tag--warn"><%= step.temperature %></span><% end %>
+              </p>
+            </div>
+            <p><%= step.body %></p>
+            <% if step.note.present? %><p class="step-note"><%= step.note %></p><% end %>
+          </li>
+        <% end %>
+      </ol>
+      <% if @the_recipe.note.present? %>
+        <p class="tip"><strong>Chef’s tip:</strong> <%= @the_recipe.note %></p>
+      <% end %>
+      <% if @the_recipe.source_url.present? || @the_recipe.photo_credit.present? %>
+        <p class="muted small">
+          <% if @the_recipe.source_url.present? %>Adapted from <a href="<%= @the_recipe.source_url %>">HowToCook</a> (public domain).<% end %>
+          <% if @the_recipe.photo_credit.present? %> Photo: <%= @the_recipe.photo_credit %>.<% end %>
+        </p>
+      <% end %>
+    </section>
+  </div>
+</article>

@@ -1,0 +1,60 @@
+<% content_for(:title, "Kitchen") %>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Chef <%= current_user.display_name %>’s kitchen</p>
+    <h1 class="display">What’s for dinner tonight?</h1>
+    <p class="lead">
+      <strong><%= @fridge_count %></strong> in the fridge ·
+      <strong><%= @seasoning_count %></strong> seasonings ·
+      <strong><%= @cook_count %></strong> meals cooked
+    </p>
+    <div class="actions">
+      <a href="/recipes" class="btn btn--primary">Find something to cook</a>
+      <a href="/pantry_items" class="btn btn--soft">Update my fridge</a>
+    </div>
+    <% if @last_cook %>
+      <p class="muted small">Last cooked: <a href="/recipes/<%= @last_cook.recipe_id %>"><%= @last_cook.recipe.name %></a>, <%= time_ago_in_words(@last_cook.created_at) %> ago.</p>
+    <% end %>
+  </div>
+  <div class="hero-chef">
+    <%= chef_image(current_user, css_class: "hero-chef-img") %>
+    <p class="bubble">
+      <% if @fridge_count.zero? %>
+        Your fridge is empty. Tell me what you bought and I’ll find you a dinner.
+      <% elsif @ready.any? %>
+        You can make <strong><%= @ready.first.recipe.name %></strong> right now. Shall we?
+      <% else %>
+        Almost there. One more ingredient and we’re cooking.
+      <% end %>
+    </p>
+  </div>
+</section>
+
+<% if @ready.any? %>
+  <section class="section">
+    <div class="section-head">
+      <h2>Ready to cook now</h2>
+      <a href="/recipes?ready=1">See all</a>
+    </div>
+    <div class="grid">
+      <% @ready.each do |match| %>
+        <%= render({ :partial => "recipe_templates/card", :locals => { :match => match } }) %>
+      <% end %>
+    </div>
+  </section>
+<% end %>
+
+<% if @almost.any? %>
+  <section class="section">
+    <div class="section-head">
+      <h2>One ingredient away</h2>
+      <a href="/recipes">See all</a>
+    </div>
+    <div class="grid">
+      <% @almost.each do |match| %>
+        <%= render({ :partial => "recipe_templates/card", :locals => { :match => match } }) %>
+      <% end %>
+    </div>
+  </section>
+<% end %>
