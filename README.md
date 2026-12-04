@@ -1,27 +1,43 @@
-# rails-8-template
+# Table for One
 
-For your AppDev Projects!
+**The problem:** people who cook for one buy groceries in family-size packs, forget what is in the fridge, and end up throwing food away because no recipe fits "two eggs, half a cabbage and some kimchi".
 
-## Deploying
+**Solved looks like:** I open the app, it already knows what is in my fridge, and it tells me what I can cook tonight for one person. When I cook, the fridge updates itself.
 
-The app is pre-configured for Render's free tier with an external Neon Postgres
-database; the walkthrough is the [Deploying a Rails App to Render](https://learn.firstdraft.com/lessons/215-rails-on-render)
-lesson, and the reasons behind each setting are in
-[Configuring Rails for Render's Free Tier](https://learn.firstdraft.com/lessons/875-configuring-rails-for-render-free-tier).
+## What it does
 
-Environment variables in production:
+- **My fridge:** add groceries with rough amounts (2 eggs, ½ cabbage), adjust with + and −, remove what is gone. Seasonings sit on the shelf.
+- **What can I cook?** All 70 recipes ranked by how much of each one you already have, with a cuisine filter and a "ready to cook" switch.
+- **Recipe page:** an order-ticket list of what is on hand, what to buy and what is optional, then numbered steps with heat, time and food-safety temperatures. Every recipe is written for one serving.
+- **I cooked this:** logs the meal and takes the ingredients it used out of your fridge, so the suggestions change.
+- **History:** every meal you cooked, with a by-cuisine breakdown.
+- **Profile:** pick one of ten clay chefs to keep you company.
 
-| Key | Who sets it | What it does |
+## Domain model
+
+| Table | Columns | Associations |
 |---|---|---|
-| `DATABASE_URL` | you, once, when Render creates the Blueprint | Your Neon **direct** connection string (no `-pooler` in the hostname) |
-| `SECRET_KEY_BASE` | Render generates it | Signs cookies and sessions; no `config/master.key` is needed |
-| `ROLLBAR_ACCESS_TOKEN` | you, optional | Turns on error reporting to [Rollbar](https://rollbar.com); without it Rollbar stays silent |
-| `WEB_CONCURRENCY`, `RAILS_MAX_THREADS`, `DB_POOL`, `SOLID_QUEUE_IN_PUMA` | `render.yaml` | The single-process, 512 MB memory profile (see `config/puma.rb`) |
-| `SOLID_QUEUE_POLL_INTERVAL`, `SOLID_QUEUE_DISPATCH_INTERVAL`, `SOLID_CABLE_POLL_INTERVAL` | optional | Seconds between database polls in production (default 5, 5, 1); lower them only if you can afford the bandwidth |
-| `SOLID_CACHE_MAX_SIZE_MB` | optional | Cache budget inside the shared database (default 64) |
-| `RACK_ATTACK_LIMIT` | optional | Requests allowed per IP per five minutes (default 300) |
+| users (Devise) | email, name, chef | has many pantry_items, cooks; has many ingredients through pantry_items; has many cooked_recipes through cooks |
+| ingredients | name, category, unit | has many pantry_items, recipe_ingredients; has many recipes through recipe_ingredients |
+| pantry_items | user_id, ingredient_id, quantity | belongs to user, ingredient |
+| recipes | name, cuisine, flavor, minutes, blurb, note, image_url, photo_credit, source_url | has many recipe_ingredients, recipe_steps, cooks |
+| recipe_ingredients | recipe_id, ingredient_id, quantity, unit, optional | belongs to recipe, ingredient |
+| recipe_steps | recipe_id, position, title, body, heat, minutes, temperature, note | belongs to recipe |
+| cooks | user_id, recipe_id | belongs to user, recipe |
 
-Add `healthCheckPath: /up` under the web service in `render.yaml` so Render waits for
-Rails to boot before sending visitors; the `/up` route is already in `config/routes.rb`.
+The ranking lives in `app/models/recipe_match.rb`: coverage is the share of required ingredients you have (partial amounts count partly), and each missing seasoning costs a little because seasonings are easy to get.
 
-All files are covered by the MIT license, see [LICENSE.txt](LICENSE.txt).
+## Run it
+
+```bash
+bin/setup               # first time only
+rails db:migrate
+rails sample_data       # 70 recipes, 132 ingredients, 2 demo users with fridges and history
+bin/server
+```
+
+Sign in as **casey@example.com** / **password** (or sam@example.com / password).
+
+## Credits
+
+Recipes adapted and rewritten for one from [HowToCook](https://github.com/Anduin2017/HowToCook) (Unlicense, public domain), which also supplied the 19 dish photos. Chef illustrations by the author.
